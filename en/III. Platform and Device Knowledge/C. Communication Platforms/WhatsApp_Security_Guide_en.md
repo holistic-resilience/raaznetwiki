@@ -141,10 +141,15 @@ In the context of Iranian surveillance, this "social graph" can be enough to map
 
 ## 6. Common Scams in Iran
 
-### "Verification Code" Scam
+### "Verification Code" and Fake Support Scams
 
-**Scenario:** You receive an SMS code from WhatsApp, followed by a message from a friend or stranger saying, "I sent my code to you by mistake, please send it back."
-**Action:** **NEVER share this code.** It is the key to your account. If you share it, the attacker will hijack your WhatsApp.
+**Scenario:** You receive an SMS code or PIN request, followed by a message from a friend, stranger, or someone claiming to be "WhatsApp Support" asking for your code or PIN.
+**Action:** **NEVER share this code or PIN.** WhatsApp will never call, text, or message you asking for your verification code or PIN. If you share it, the attacker will hijack your WhatsApp.
+
+### Pairing Code and QR Code Scams
+
+**Scenario:** A website or stranger directs you to "verify" an account by scanning a QR code or entering a pairing code in WhatsApp under "Linked Devices".
+**Action:** **Never scan a QR code or enter a pairing code requested by anyone else.** Only scan a QR code when you yourself have just opened WhatsApp Web or Desktop on your own computer. Entering a code links the attacker's device to your account, granting them access to your chats.
 
 ### "Family Emergency" Scam
 
