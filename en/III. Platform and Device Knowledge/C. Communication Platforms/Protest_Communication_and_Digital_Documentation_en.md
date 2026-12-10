@@ -96,6 +96,7 @@ If you are witnessing a crime and want to submit footage to human rights organiz
 - **Tools:**
   - **eyeWitness to Atrocities:** Captures verifiable footage with embedded metadata. It stores footage in a secure, hidden gallery and allows strictly secure upload to legal experts.
   - **ProofMode:** A lighter alternative that creates cryptographic "proof" data for your photos/videos without modifying the original file.
+  - **Tella:** Encrypts photos, videos, and files with a separate passcode (distinct from your phone passcode). Filming directly within Tella keeps files off your standard camera roll and prevents automatic cloud uploads.
 - **Action:** Do **NOT** post these raw files on social media. The metadata reveals your exact location and identity. Send them directly to trusted organizations via secure channels (e.g., SecureDrop or Signal).
 
 ### 2. Recording for Public Awareness (Social Media)
@@ -113,7 +114,7 @@ If you intend to share footage publicly (Instagram, Twitter/X) to raise awarenes
 
 - **Filming Security Forces:** Keep a safe distance. Try to film from a concealed location (e.g., inside a building/vehicle) if possible.
 - **Team Work:** If filming in a crowd, have a "spotter" watch your back for plainclothes officers (Basij) who often target those recording.
-- **Lock Screen:** Start recording, then lock your screen if your camera app supports it (or use `Quick Video Recorder` apps that film with the screen off).
+- **Lock Screen:** Launch the camera directly from the lock screen without unlocking your phone (e.g., swipe left or long-press the camera icon on iOS; swipe left or double-press the power button on Android). With face unlock disabled, if your phone is seized while filming, your device data remains locked.
 
 ---
 
@@ -137,7 +138,7 @@ If you intend to share footage publicly (Instagram, Twitter/X) to raise awarenes
 | :----------------- | :----------------------------------- |
 | **Chat (Online)**  | Signal (Disappearing Msgs ON)        |
 | **Chat (Offline)** | Briar (Bluetooth/Wi-Fi)              |
-| **Evidence**       | eyeWitness / ProofMode               |
+| **Evidence**       | eyeWitness / ProofMode / Tella       |
 | **Public Video**   | Blur faces + Strip Metadata (Signal) |
 | **Phone Security** | 6+ Digit PIN, No Biometrics          |
 | **Emergency**      | Memorize lawyer/family numbers       |

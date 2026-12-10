@@ -88,12 +88,14 @@ Instead of sharing your phone number, share a username.
 
 Default settings are not sufficient for high-risk users.
 
-### "Always Relay Calls" (Crucial)
+### "Always Relay Calls" and Call History
 
 By default, Signal calls connect P2P (Peer-to-Peer) for quality, which reveals your IP address to the person you are calling.
 
 - **Enable:** Settings > Privacy > Advanced > **Always relay calls**.
-- _Why:_ This routes calls through Signal servers, masking your IP address from the recipient and protecting your location.
+  - _Why:_ This routes calls through Signal servers, masking your IP address from the recipient and protecting your location.
+- **Disable "Show Calls in Recents" (iOS only):** Settings > Privacy > Calling > disable **Show Calls in Recents**.
+  - _Why:_ Prevents iOS from recording Signal calls into the system call log, which can be extracted if your phone is confiscated.
 
 ### Link Previews
 
@@ -121,6 +123,8 @@ This is your primary defense against device seizure.
     - **High Risk (Protest/Action):** Set to 5 minutes or 1 hour.
     - **Medium Risk:** Set to 1 week.
 
+> **Important:** Messages only disappear after they have been read. Unread incoming messages will remain on a seized device.
+
 ### Registration Lock (Anti-Hijacking)
 
 Prevents authorities from hijacking your account by cloning your SIM card or intercepting SMS.
@@ -129,10 +133,11 @@ Prevents authorities from hijacking your account by cloning your SIM card or int
 - **Action:** Set a PIN. Signal will require this PIN to register your number on a new device.
 - _Warning:_ If you forget this PIN, you will be locked out of your account for 7 days if you reinstall.
 
-### Screen Security
+### Screen and Notification Security
 
 - **Android:** Settings > Privacy > **Screen security** (Blocks screenshots).
 - **iOS:** Settings > Privacy > **Hide Screen in App Switcher**.
+- **Notification Privacy:** Settings > Notifications > set to **No Name or Content** (iOS) or **No name or message** (Android). This stops previews and sender names from appearing on lock screens or persisting in OS notification logs.
 - **Incognito Keyboard (Android):** Settings > Privacy > **Incognito Keyboard** (Prevents Gboard/Samsung Keyboard from learning your typing history).
 
 ---
