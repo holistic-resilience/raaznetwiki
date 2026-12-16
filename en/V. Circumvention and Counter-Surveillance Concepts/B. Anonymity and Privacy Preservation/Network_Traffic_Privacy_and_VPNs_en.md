@@ -33,7 +33,7 @@ prerequisites:
     "Ability to install software",
   ]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/مفاهیم-عبور-از-سانسور-و-مقابله-با-نظارت/ناشناسماندن-و-حفظ-حریم-خصوصی/network-traffic-privacy-and-vpns"
 ---
@@ -67,7 +67,7 @@ A VPN creates an encrypted tunnel between your device and a server outside Iran.
 
 In Iran, thousands of "free" VPNs circulate on Telegram and third-party app stores. **Avoid these.**
 
-- **Malware:** Many contain spyware used to log user activity.
+- **Malware:** Many contain spyware used to log user activity. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" (reported by Recorded Future in 2026).
 - **Data Selling:** Free services often monetize by selling user traffic data.
 - **State-Run Honeypots:** Some free VPNs are operated by intelligence agencies to identify dissidents.
 
@@ -86,7 +86,7 @@ Based on security audits and resilience against censorship:
 
 | Provider       | Key Features for Iran                                                                                           | Payment Anonymity     |
 | :------------- | :-------------------------------------------------------------------------------------------------------------- | :-------------------- |
-| **Mullvad**    | High transparency, no account required (numbered IDs), supports bridges and obfuscation (Shadowsocks).          | Cash, Monero, Crypto  |
+| **Mullvad**    | High transparency, no account required (numbered IDs), WireGuard only since January 2026, with obfuscation (Shadowsocks, QUIC, LWO). | Cash, Monero, Crypto  |
 | **IVPN**       | Strong ethics, supports V2Ray obfuscation (Desktop/iOS) to bypass DPI.                                          | Cash, Monero, Bitcoin |
 | **Proton VPN** | "Stealth" protocol designed to look like normal HTTPS traffic. Free tier is unlimited (though often congested). | Cash, Bitcoin         |
 
@@ -125,7 +125,7 @@ Tor (The Onion Router) provides anonymity by routing traffic through three rando
 
 Direct connections to the Tor network are often blocked in Iran. You must use **Pluggable Transports (Bridges)**:
 
-- **Snowflake:** Makes Tor traffic look like a WebRTC video call. Very effective in Iran.
+- **Snowflake:** Makes Tor traffic look like a WebRTC video call. Very effective in Iran, though during the January 2026 shutdown the Tor Project reported that all of its pluggable transports, Snowflake included, were affected and Iranian usage fell almost to zero until the shutdown eased.
 - **obfs4:** Makes traffic look like random, unreadable data.
 
 ### Accessing Tor

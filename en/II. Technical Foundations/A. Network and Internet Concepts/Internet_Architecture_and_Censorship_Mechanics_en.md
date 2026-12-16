@@ -28,7 +28,7 @@ security_level: "Essential"
 language: "English"
 prerequisites: ["Basic Computer Literacy"]
 estimated_read_time: "12 minutes"
-last_updated: "2026-02-12"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/مبانی-فنی/مفاهیم-شبکه-و-اینترنت/internet-architecture-and-censorship-mechanics"
 ---
@@ -63,7 +63,7 @@ The Islamic Republic has developed an intranet known as the **National Informati
 
 ### Strategic Goal
 
-The NIN is designed to allow the government to cut off access to the global internet (International connectivity) while keeping domestic services (banking, government portals, internal messaging apps) operational. This allows for "internet shutdowns" that cripple communication with the outside world without collapsing the internal economy.
+The NIN is designed to allow the government to cut off access to the global internet (International connectivity) while keeping domestic services (banking, government portals, internal messaging apps) operational. This allows for "internet shutdowns" that cripple communication with the outside world without collapsing the internal economy. Authorities used it in a near-total blackout from 8 January 2026 during nationwide protests, and again in a national shutdown from 28 February 2026, during the war, that lasted until a partial restoration on 26 May 2026.
 
 ### Implications for Users
 

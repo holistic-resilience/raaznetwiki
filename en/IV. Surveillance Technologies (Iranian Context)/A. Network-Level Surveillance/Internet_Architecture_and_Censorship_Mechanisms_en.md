@@ -34,7 +34,7 @@ prerequisites:
     "Familiarity with how a browser loads a webpage",
   ]
 estimated_read_time: "12 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/فناوریهای-نظارتی-ویژه-شرایط-ایران/پایش-و-نظارت-در-سطح-شبکه/internet-architecture-and-censorship-mechanisms"
 ---
@@ -137,11 +137,12 @@ When civil unrest occurs, the state escalates from filtering to disconnection.
 
 ### The "White-Listing" Model
 
-During major shutdowns (like in 2019 or 2022), the internet is not simply "unplugged."
+During major shutdowns (like in 2019, 2022, and the two 2026 shutdowns: from 8 January during the protests, and from 28 February to a partial restoration on 26 May during the war), the internet is not simply "unplugged."
 
 - **The Intranet Remains:** The NIN remains active. Users can open Iranian apps, transfer money, and visit government sites.
 - **The Global Cut:** International traffic is dropped at the TIC gateway.
 - **Selective Access:** A "White List" exists for critical infrastructure. Hospitals, banks, and certain government-aligned news agencies retain access to the global internet, while the general public is cut off.
+- **Tiered Access (2026):** In 2026 authorities extended this into tiered access. Holders of so-called "white SIMs" and subscribers to a paid "Internet Pro" service could reach international sites, while ordinary users stayed heavily restricted.
 
 ### Mobile Data Blackouts
 
