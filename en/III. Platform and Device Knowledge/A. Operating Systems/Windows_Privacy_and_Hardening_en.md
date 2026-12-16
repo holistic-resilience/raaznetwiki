@@ -21,6 +21,7 @@ topics:
     "Surveillance Protection",
   ]
 summary: "Comprehensive guide to securing Microsoft Windows, minimizing telemetry, and hardening the system against surveillance and forensic analysis."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated"
 content_type: "Educational Guide"
 security_level: "Intermediate"
@@ -44,10 +45,10 @@ This guide covers selecting the right edition, performing a clean installation, 
 
 ### Windows 10 vs. Windows 11
 
-Microsoft has announced that **Windows 10 will reach its End of Life (EOL) on October 14, 2025**. After this date, it will no longer receive security updates, leaving it vulnerable to new attacks.
+**Windows 10 reached its End of Life (EOL) on October 14, 2025**. It now gets security updates only through Microsoft's consumer Extended Security Updates (ESU) program, which ends on October 12, 2027. After that date, it will be vulnerable to new attacks.
 
 - **Recommendation:** If your hardware supports it, upgrade to **Windows 11**.
-- **Hardware Limitations:** If your device cannot run Windows 11 securely, consider switching to a Linux distribution (e.g., Ubuntu, Fedora) before the 2025 deadline.
+- **Hardware Limitations:** If your device cannot run Windows 11 securely, consider switching to a Linux distribution (e.g., Ubuntu, Fedora) before ESU ends in October 2027.
 
 ### Windows Editions: Home vs. Pro vs. Enterprise
 
@@ -78,7 +79,7 @@ Always perform a "clean install" (wiping the drive) rather than using the pre-in
 By default, Windows 11 forces you to sign in with a Microsoft Account, linking your activity to your online identity.
 
 - **Privacy Goal:** Use a **Local Account** (offline account) to keep data on the device.
-- **How to bypass (Windows 11):** During setup, if forced to connect to Wi-Fi, you can often bypass this by disconnecting the internet or using specific command-line bypasses (e.g., `OOBE\BYPASSNRO` in the command prompt accessed via `Shift + F10`).
+- **How to bypass (Windows 11):** During setup, if forced to connect to Wi-Fi, you can often bypass this by disconnecting the internet or using specific command-line bypasses (e.g., `OOBE\BYPASSNRO` in the command prompt accessed via `Shift + F10`). Microsoft began removing these workarounds in 2025, including `OOBE\BYPASSNRO` and `start ms-cxh:localonly`, so they may not work on newer Windows 11 builds.
 
 ---
 
@@ -154,10 +155,9 @@ For users with **Windows Pro/Enterprise**, the **Group Policy Editor** (`gpedit.
 | :--------------------------------------- | :------------------------------- | :--------------------------------- | :--------------------------------------------------------------------------------------------- |
 | **Windows Components > AutoPlay**        | Turn off AutoPlay                | **Enabled**                        | Prevents malware from running automatically when USBs are inserted.                            |
 | **Windows Components > Data Collection** | Allow Diagnostic Data            | **Disabled** (or Limit to minimum) | Reduces telemetry sent to Microsoft.                                                           |
-| **Windows Components > Search**          | Allow Cortana                    | **Disabled**                       | Removes voice assistant data collection.                                                       |
 | **Windows Components > Search**          | Don't search the web...          | **Enabled**                        | Prevents local searches (e.g., searching for a file) from being sent to Bing.                  |
 | **Windows Components > OneDrive**        | Prevent the usage of OneDrive... | **Enabled**                        | Stops files from syncing to the cloud automatically.                                           |
-| **Windows Components > Windows AI**      | Turn off Recall                  | **Enabled**                        | **CRITICAL:** Disables the AI feature that takes screenshots of your screen every few seconds. |
+| **Windows Components > Windows AI**      | Allow Recall to be enabled       | **Disabled**                       | **CRITICAL:** Removes the AI feature that takes screenshots of your screen every few seconds.  |
 
 > [!danger] Disable "Recall" Immediately
 > The **Recall** feature (part of Copilot+) periodically takes screenshots of everything you see on your screen to create a searchable timeline. This creates a massive forensic database of your activity, which, despite being encrypted, can be trivially accessed by malware without special permissions once you are logged in.

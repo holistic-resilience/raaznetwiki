@@ -32,7 +32,7 @@ prerequisites:
     "Access to device settings",
   ]
 estimated_read_time: "20 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/شناخت-پلتفرمها-و-تجهیزات/سیستمعاملها/android-security-hardening-and-customization"
 ---
@@ -51,7 +51,7 @@ The foundation of your mobile security is the operating system itself. While sto
 
 **GrapheneOS** is the recommended choice for high-risk users, including activists and journalists. It is a hardened version of Android that prioritizes privacy and security without sacrificing usability.
 
-- **Device Support:** Exclusive to **Google Pixel** devices. This is because Pixels meet specific hardware security requirements (Titan M2 security chip, verified boot support for custom keys).
+- **Device Support:** Currently limited to **Google Pixel** devices. Motorola announced a GrapheneOS partnership in March 2026, with its first supported phones expected in 2027. Pixels are supported because Pixels meet specific hardware security requirements (Titan M2 security chip, verified boot support for custom keys).
 - **Key Features:**
   - **Sandboxed Google Play:** Runs Google services as regular apps without special system privileges. You get app compatibility (notifications, maps) without giving Google deep access to your device.
   - **Hardened Memory Allocator:** Makes it significantly harder for attackers to exploit memory corruption vulnerabilities.
@@ -68,6 +68,8 @@ If you cannot use GrapheneOS, you must harden your stock Android device.
 - **Updates are Critical:** Ensure your device is still receiving security updates. If your phone is "End-of-Life" (no longer supported), it is vulnerable to known exploits.
   - _Samsung:_ Offers up to 4-7 years of updates on newer models.
   - _Xiaomi/Other:_ Support windows vary; check manufacturer sites.
+- **Advanced Protection (Android 16+):** Google's one-switch high-security mode, similar to iPhone Lockdown Mode. It disables 2G, keeps Google Play Protect on, reboots the phone after 72 hours locked, and limits USB to charging while locked. It also blocks installing apps from outside the Play Store, so it conflicts with Obtainium and F-Droid.
+  - _Settings → Security & privacy → Advanced Protection → Device Protection._
 
 ### A Note on Other Custom ROMs
 
@@ -124,11 +126,13 @@ Accessing the Google Play Store is often restricted in Iran due to sanctions or 
     - _Best for:_ Free and Open Source Software (FOSS).
     - _Why:_ Apps are auditable and generally privacy-respecting. Use the "Droid-ify" client for a better experience and faster updates than the official F-Droid app.
 
+> **Developer verification:** Since 30 September 2026, certified Android phones in Brazil, Indonesia, Singapore and Thailand only install apps from developers registered with Google. Google plans to extend this worldwide in 2027. Apps from unregistered developers, including some on F-Droid and GitHub, will then need Android's slower "advanced flow" to install.
+
 ### Essential Privacy Apps
 
 | Category      | Recommended App             | Notes                                                                                       |
 | :------------ | :-------------------------- | :------------------------------------------------------------------------------------------ |
-| **Browser**   | **Mull** or **Vanadium**    | Mull (hardened Firefox) or Vanadium (GrapheneOS Chrome). Install **uBlock Origin** on Mull. |
+| **Browser**   | **Vanadium**                | Vanadium (GrapheneOS Chrome).                                                               |
 | **Messaging** | **Signal**                  | Enable "Registration Lock" and disappearing messages.                                       |
 | **Keyboard**  | **HeliBoard**               | Open-source keyboard that does not log keystrokes or send data to the cloud.                |
 | **Camera**    | **Secure Camera**           | Removes EXIF metadata (location, device model) from photos by default.                      |
