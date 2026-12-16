@@ -32,7 +32,7 @@ prerequisites:
     "Familiarity with VPN concepts",
   ]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   en: "/en/wiki/surveillance-technologies-iranian-context/network-level-surveillance/web-tracking-technologies-and-browser-security"
 ---
@@ -155,7 +155,6 @@ other_languages:
 
 - **اندروید (Android):**
   - **Firefox برای اندروید:** از **uBlock Origin** پشتیبانی می‌کند (برخلاف کروم اندروید). این مرورگر توصیه شده برای موبایل است.
-  - **Mull Browser:** یک فورکِ امن‌سازی شده از فایرفاکس برای اندروید که در F-Droid موجود است.
 - **آی‌او‌اس (iOS):**
   - به دلیل محدودیت‌های اپل، تمام مرورگرها از موتور WebKit استفاده می‌کنند. **Onion Browser** (تایید شده توسط پروژه Tor) یا **Brave** انتخاب‌های مناسبی هستند، اما به اندازه نسخه‌های دسکتاپ در برابر اثرانگشت‌نگاری مقاوم نیستند.
 

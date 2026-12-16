@@ -15,6 +15,7 @@ audience: [General Public, Activists, Journalists]
 topics:
   ["Browser Hardening", "Content Blocking", "Anti-Fingerprinting", "WebRTC"]
 summary: "راهنمایی برای ایمن‌سازی و مقاوم‌سازی مرورگرهای وب در برابر نظارت و ردیابی، با تمرکز بر افزونه‌های ضروری مانند uBlock Origin و تنظیمات حیاتی متناسب با شرایط اینترنت در ایران."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated Resources"
 content_type: "Educational Guide"
 security_level: "High"
@@ -129,7 +130,6 @@ other_languages:
 
 - **اندروید (Android):**
   - **Firefox for Android:** از **uBlock Origin** به عنوان افزونه پشتیبانی می‌کند. این بهترین گزینه برای حریم خصوصی در اندروید است.
-  - **Mull Browser:** یک نسخه مقاوم‌سازی شده از فایرفاکس برای اندروید (موجود در F-Droid) که برای کاربران حرفه‌ای توصیه می‌شود.
 - **آی‌اواس (iOS - iPhone/iPad):**
   - اپل تمام مرورگرها را مجبور به استفاده از موتور WebKit می‌کند، به این معنی که فایرفاکس در iOS عملاً پوسته‌ای روی سافاری است.
   - **AdGuard for iOS:** از آنجا که افزونه‌ها محدود هستند، از اپلیکیشن AdGuard برای مسدود کردن تبلیغات و ردیاب‌ها در سافاری استفاده کنید.

@@ -29,7 +29,7 @@ language: "English"
 prerequisites:
   ["Basic mobile security knowledge", "Familiarity with 2FA and encryption"]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-18"
+last_updated: "2026-12-16"
 other_languages:
   en: "/en/wiki/platform-and-device-knowledge/mobile-devices/advanced-mobile-threats-and-countermeasures"
 ---
@@ -136,7 +136,7 @@ other_languages:
 
 اگر روش جایگزینی وجود دارد، هرگز از پیامک برای احراز هویت دو‌مرحله‌ای استفاده نکنید.
 
-- **استفاده از TOTP:** از اپلیکیشن‌های احراز هویت مثل **Aegis** (برای اندروید) یا **Raivo** (برای iOS) استفاده کنید.
+- **استفاده از TOTP:** از اپلیکیشن‌های احراز هویت مثل **Aegis** (برای اندروید) یا **Ente Auth** (برای iOS) استفاده کنید.
 - **استفاده از کلید امنیتی/Passkeys:** کلیدهای سخت‌افزاری (YubiKey) یا Passkeyهای روی دستگاه در برابر شنود سیم‌کارت مصون هستند.
 
 #### ج. پین سیم‌کارت (کارایی محدود)

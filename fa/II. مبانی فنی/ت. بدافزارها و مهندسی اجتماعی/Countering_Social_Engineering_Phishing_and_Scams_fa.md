@@ -16,6 +16,7 @@ audience: [General Public, Activists, Journalists, Iranian Citizens]
 topics:
   ["Malware and Social Engineering", "Scam Prevention", "Identity Protection"]
 summary: "راهنمای جامع شناسایی و خنثی‌سازی حملات مهندسی اجتماعی، کمپین‌های فیشینگ و کلاهبرداری‌های دیجیتال، با تمرکز ویژه بر تهدیدات رایج در ایران."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated Resources"
 content_type: "Educational Guide"
 security_level: "Basic"
@@ -103,7 +104,7 @@ other_languages:
 ### اسپم تقویم گوگل (Google Calendar)
 
 - **کلاهبرداری:** اسپمرها دعوت‌نامه‌های تقویمی ارسال می‌کنند که به طور خودکار رویدادهایی حاوی لینک‌های فیشینگ (مثلاً "شما برنده آیفون شدید") را در برنامه شما قرار می‌دهند.
-- **دفاع:** به تنظیمات تقویم گوگل (Settings) > تنظیمات رویداد (Event Settings) بروید و در بخش "Automatically add invitations"، گزینه **"No, only show invitations to which I have responded"** را انتخاب کنید.
+- **دفاع:** به تنظیمات تقویم گوگل (Settings) > تنظیمات رویداد (Event settings) بروید و در بخش "Add invitations to my calendar"، گزینه **"Only if the sender is known"** (یا **"When I respond to the invitation in email"**) را انتخاب کنید.
 
 ### خرید آنلاین
 
@@ -133,7 +134,7 @@ other_languages:
 
 ### تقویت لایه‌های دفاعی
 
-- **فعال‌سازی احراز هویت دو مرحله‌ای (2FA):** از یک اپلیکیشن احراز هویت (Google Auth، Authy و غیره) یا کلید سخت‌افزاری (YubiKey) استفاده کنید. در صورت امکان از 2FA پیامکی اجتناب کنید.
+- **فعال‌سازی احراز هویت دو مرحله‌ای (2FA):** از یک اپلیکیشن احراز هویت (Google Auth، Ente Auth و غیره) یا کلید سخت‌افزاری (YubiKey) استفاده کنید. در صورت امکان از 2FA پیامکی اجتناب کنید.
 - **تنظیمات حریم خصوصی:** شبکه‌های اجتماعی خود را محدود (Private) کنید. اگر صدا و تصویر شما عمومی باشد، می‌توان از آن‌ها برای آموزش هوش مصنوعی جهت ساخت دیپ‌فیک استفاده کرد.
 - **امنیت مرورگر:** افزونه **uBlock Origin** را برای مسدود کردن تبلیغات مخرب و پاپ‌آپ‌ها نصب کنید.
 - **بهداشت دستگاه:** سیستم عامل و برنامه‌های خود را به‌روز نگه دارید. گوشی خود را به طور هفتگی ریستارت کنید تا بدافزارهای غیرپایدار (Non-persistent) مختل شوند.

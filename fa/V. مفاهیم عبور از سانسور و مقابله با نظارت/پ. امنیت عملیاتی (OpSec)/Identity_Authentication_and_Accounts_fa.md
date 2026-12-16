@@ -27,7 +27,7 @@ language: "Persian"
 prerequisites:
   ["Basic digital literacy", "Access to circumvention tools (VPN/Tor)"]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   en: "/en/wiki/circumvention-and-counter-surveillance-concepts/operational-security-opsec/identity-authentication-and-accounts"
 ---
@@ -73,7 +73,7 @@ other_languages:
 
 1.  **اپلیکیشن‌های تولید کد (TOTP):** این برنامه‌ها کدها را به صورت آفلاین روی دستگاه شما تولید می‌کنند. حتی اگر اینترنت قطع باشد، می‌توانید وارد شوید.
     - **اندروید:** [Aegis Authenticator](https://getaegis.app/) (رایگان، متن‌باز، دارای بک‌آپ رمزگذاری شده).
-    - **آی‌او‌اس:** [Raivo OTP](https://raivo-otp.com/) یا [Ente Auth](https://ente.io/auth/).
+    - **آی‌او‌اس:** [2FAS](https://2fas.com/) یا [Ente Auth](https://ente.io/auth/).
 2.  **کلیدهای امنیتی سخت‌افزاری:** کلیدهای فیزیکی USB/NFC (مانند YubiKey) استاندارد طلایی امنیت هستند. آن‌ها در برابر فیشینگ مصون‌اند. با این حال، خرید ناشناس آن‌ها در ایران دشوار است و ممکن است در تفتیش‌های فیزیکی ضبط شوند.
 3.  **Passkeys (کلیدهای عبور):** استاندارد جدیدی که با استفاده از رمزنگاری ذخیره شده در دستگاه، جایگزین رمز عبور می‌شود. هر جا که پشتیبانی می‌شود (مثل گوگل، گیت‌هاب) از این روش استفاده کنید.
 

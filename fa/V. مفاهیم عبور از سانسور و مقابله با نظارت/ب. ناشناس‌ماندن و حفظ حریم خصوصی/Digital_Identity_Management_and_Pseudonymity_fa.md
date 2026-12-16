@@ -16,7 +16,7 @@ source: "Raaznet Aggregated Resources"
 content_type: "Guide"
 security_level: "High"
 language: "Persian"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   en: "/en/wiki/circumvention-and-counter-surveillance-concepts/anonymity-and-privacy-preservation/digital-identity-management-and-pseudonymity"
 ---
@@ -120,7 +120,7 @@ other_languages:
 
 ### امن‌سازی حساب‌ها
 
-- **تایید دو مرحله‌ای (2FA):** روی _تمام_ حساب‌ها تایید دو مرحله‌ای را فعال کنید. از **اپلیکیشن‌های TOTP** (مانند Raivo، Aegis، Ente Auth) یا **کلیدهای سخت‌افزاری** (YubiKey) استفاده کنید. **از پیامک (SMS) برای 2FA استفاده نکنید**، زیرا اپراتورها در ایران می‌توانند کدها را شنود کنند.
+- **تایید دو مرحله‌ای (2FA):** روی _تمام_ حساب‌ها تایید دو مرحله‌ای را فعال کنید. از **اپلیکیشن‌های TOTP** (مانند 2FAS، Aegis، Ente Auth) یا **کلیدهای سخت‌افزاری** (YubiKey) استفاده کنید. **از پیامک (SMS) برای 2FA استفاده نکنید**، زیرا اپراتورها در ایران می‌توانند کدها را شنود کنند.
 - **مدیریت رمز عبور:** از **Bitwarden** یا **KeePassXC** برای تولید رمزهای عبور منحصر‌به‌فرد و پیچیده برای هر هویت استفاده کنید. هرگز از یک رمز عبور دو بار استفاده نکنید.
 
 ---

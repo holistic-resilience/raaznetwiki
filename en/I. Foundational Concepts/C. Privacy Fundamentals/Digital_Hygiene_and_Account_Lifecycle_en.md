@@ -21,6 +21,7 @@ topics:
     "Digital Footprint",
   ]
 summary: "A comprehensive guide to managing your digital footprint in the Iranian context, from secure account creation and daily hygiene to anti-doxxing measures and safe account deletion."
+last_updated: "2026-12-16"
 source: "Consolidated from Privacy Guides, Tactical Tech, and Certfa"
 content_type: "Guide"
 security_level: "High"
@@ -69,7 +70,7 @@ In Iran, SIM cards are tied to your National ID. Using a +98 number for sensitiv
 ### 4. Strong Authentication
 
 - **Passwords:** Use a Password Manager (Bitwarden, KeePassXC, 1Password) to generate unique, complex passwords for every site.
-- **2FA/MFA:** Enable Two-Factor Authentication everywhere. Prioritize TOTP apps (Aegis on Android, Raivo/Ente on iOS) over SMS.
+- **2FA/MFA:** Enable Two-Factor Authentication everywhere. Prioritize TOTP apps (Aegis on Android, Ente Auth/2FAS on iOS) over SMS.
 
 ---
 
@@ -82,7 +83,7 @@ Digital hygiene requires regular maintenance. Set a reminder (e.g., every 3 mont
 If you use Android or Google services, your account holds a wealth of data.
 
 - **Privacy Checkup:** Run Google's [Privacy Checkup](https://myaccount.google.com/privacycheckup) regularly.
-- **Location History (Timeline):** Google is transitioning "Timeline" data to be stored **on-device** rather than in the cloud.
+- **Location History (Timeline):** Google has moved "Timeline" data to be stored **on-device** rather than in the cloud, and Timeline is no longer available on the web.
   - _Action:_ Ensure your Maps app is updated. Configure auto-delete settings (e.g., delete data older than 3 months).
   - _Risk:_ While on-device storage prevents cloud subpoenas, if your phone is seized by FATA (Cyber Police), the data is physically accessible. **Disable Location History entirely** for sensitive devices.
 - **Web & App Activity:** Set this to auto-delete every 3 or 18 months.
@@ -91,7 +92,7 @@ If you use Android or Google services, your account holds a wealth of data.
 
 - **Facebook Link History:** Meta recently introduced "Link History," which tracks websites you visit via the Facebook browser.
   - _Disable:_ Settings & Privacy → Settings → Browser → Turn off **Link History**.
-- **Twitter/X:** Regularly delete old tweets using services like Redact.dev or Semiphemeral. Old posts can be mined for location data or sentiment analysis.
+- **Twitter/X:** Regularly delete old tweets using services like Redact.dev. Old posts can be mined for location data or sentiment analysis.
 - **Telegram:**
   - Check **Active Sessions** regularly and terminate unknown devices.
   - Set **Account Self-Destruct** to the minimum period (1 month or 3 months).

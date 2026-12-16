@@ -32,7 +32,7 @@ prerequisites:
     "Familiarity with sideloading (Android)",
   ]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-18"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/شناخت-پلتفرمها-و-تجهیزات/دستگاههای-موبایل-تلفن-همراه/privacy-focused-mobile-apps-and-stores"
 ---
@@ -74,12 +74,11 @@ Your choice of browser determines how easily the government can track your inter
 ### For Anonymity & Censorship Circumvention
 
 - **[Tor Browser](https://www.torproject.org/download/) (Android)**: The gold standard for anonymity. It routes traffic through the Tor network, masking your IP address and bypassing local filtering.
-  - _Iran Tip:_ You will likely need to configure **Bridges** (specifically **Snowflake** or **Meek-azure**) to connect to Tor from within Iran.
+  - _Iran Tip:_ You will likely need to configure **Bridges** (specifically **Snowflake** or **meek**) to connect to Tor from within Iran.
 - **[Onion Browser](https://onionbrowser.com/) (iOS)**: The recommended Tor client for iPhone users.
 
 ### For Daily Use (Hardened Privacy)
 
-- **[Mull](https://github.com/DivestOS/Mull-Fenix) (Android)**: A privacy-hardened fork of Firefox available on F-Droid. It strips out Mozilla's telemetry. Pair with **uBlock Origin** for maximum protection.
 - **[Brave Browser](https://brave.com/) (Android/iOS)**: User-friendly and fast. Built-in ad and tracker blocking.
   - _Configuration:_ Go to Settings > Shields & Privacy. Set blocking to "Aggressive" and enable "Block Fingerprinting".
 - **[Cromite](https://github.com/uazo/cromite) (Android)**: A fork of Chromium (like Chrome) but with all Google tracking removed and built-in adblocking. A good alternative if you prefer the Chrome interface but want privacy.
@@ -107,7 +106,7 @@ If you are documenting human rights violations or attending protests, standard c
   - **Encryption:** Photos/Videos taken in Tella are encrypted immediately and hidden from the main gallery.
   - **Camouflage:** You can change the app icon to look like a calculator or game.
   - **Quick Delete:** A panic button can wipe all sensitive data instantly.
-- **[Scrambled Exif](https://f-droid.org/en/packages/com.jarsilio.android.scrambled.exif/) (Android)**: A utility to strip metadata (location, device model, time) from photos before you share them on social media.
+- **[Scrambled Exif](https://f-droid.org/en/packages/com.jarsilio.android.scrambledeggsif/) (Android)**: A utility to strip metadata (location, device model, time) from photos before you share them on social media.
 - **[Magic Earth](https://www.magicearth.com/)**: A privacy-focused map app that allows offline navigation. Download the map of your city/region and use it in "Airplane Mode" to avoid location tracking via cell towers.
 
 ---
@@ -142,4 +141,4 @@ Reproductive health data is sensitive. Avoid apps that store data in the cloud.
 1.  **Delete Local Store Apps:** Uninstall Cafe Bazaar or Myket immediately.
 2.  **Update Manually:** Use Obtainium or F-Droid Basic to keep apps updated. Outdated apps have security holes.
 3.  **Segregate Identity:** Do not link your real Iranian phone number to Telegram or Signal if possible; use a virtual number or foreign SIM for high-risk accounts.
-4.  **Disconnect:** During protests, turn off Mobile Data and use **Briar** or **Silence** (for encrypted SMS) to communicate.
+4.  **Disconnect:** During protests, turn off Mobile Data and use **Briar** to communicate.

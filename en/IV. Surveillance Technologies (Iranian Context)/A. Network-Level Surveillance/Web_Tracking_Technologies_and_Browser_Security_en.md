@@ -32,7 +32,7 @@ prerequisites:
     "Familiarity with VPN concepts",
   ]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/فناوریهای-نظارتی-ویژه-شرایط-ایران/پایش-و-نظارت-در-سطح-شبکه/web-tracking-technologies-and-browser-security"
 ---
@@ -157,7 +157,6 @@ Mobile security is critical as smartphones are the primary access point in Iran.
 
 - **Android:**
   - **Firefox for Android:** Supports **uBlock Origin** (unlike Chrome for Android). This is the recommended mobile browser.
-  - **Mull Browser:** A privacy-hardened fork of Firefox for Android available on F-Droid.
 - **iOS:**
   - Due to Apple's restrictions, all browsers use the WebKit engine. **Onion Browser** (verified by Tor Project) or **Brave** are decent choices, but they are not as resistant to fingerprinting as desktop versions.
 

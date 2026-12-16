@@ -22,6 +22,7 @@ topics:
     "Digital Hygiene",
   ]
 summary: "A comprehensive guide to securing commercial accounts (Google, Meta, TikTok) and minimizing data collection through privacy settings and alternative frontends."
+last_updated: "2026-12-16"
 source: "Raaznet"
 content_type: "Guide"
 security_level: "High"
@@ -74,7 +75,7 @@ Meta platforms are aggressive in tracking user behavior across the web.
   - Go to **Settings > Your Information > Off-Facebook Activity**.
   - Select **Clear History** and then **Disconnect Future Activity**. This prevents Meta from associating your browsing on third-party sites/apps with your account.
 - **Two-Factor Authentication (2FA):**
-  - **Avoid SMS 2FA:** In Iran, SMS can be intercepted by mobile network operators. Use an authenticator app (like Aegis or Raivo) or a hardware key.
+  - **Avoid SMS 2FA:** In Iran, SMS can be intercepted by mobile network operators. Use an authenticator app (like Aegis or Ente Auth) or a hardware key.
 
 ### Zoom
 

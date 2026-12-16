@@ -17,6 +17,7 @@ audience:
 topics:
   ["Device Security", "Physical Protection", "OS Hardening", "Anti-Forensics"]
 summary: "Comprehensive guide to securing mobile and desktop devices against physical seizure, forensic extraction, and digital surveillance within the Iranian threat landscape."
+last_updated: "2026-12-16"
 source: "Raaznet Wiki Aggregation"
 content_type: "Guide"
 security_level: "High"
@@ -86,7 +87,7 @@ Simple PINs (4-6 digits) can be brute-forced by forensic hardware in minutes or 
 **Warning regarding SMS:** In Iran, telecommunication providers (MCI, Irancell, Rightel) are heavily monitored or state-owned. SMS 2FA codes can be intercepted.
 
 - **Do NOT use SMS 2FA.**
-- **Use Authenticator Apps:** Use apps like **Aegis** (Android/F-Droid), **Raivo** (iOS), or **Ente Auth**. These generate codes offline on your device.
+- **Use Authenticator Apps:** Use apps like **Aegis** (Android/F-Droid), **2FAS** (iOS), or **Ente Auth**. These generate codes offline on your device.
 - **Hardware Keys:** For high-risk users, use a hardware key (like YubiKey) for accounts. This prevents phishing completely.
 
 ---

@@ -14,6 +14,7 @@ difficulty: "Intermediate"
 audience: [General Public, Activists, Journalists]
 topics: ["Digital Privacy", "Censorship Circumvention", "FOSS Alternatives"]
 summary: "A curated list of privacy-respecting software alternatives tailored for Iranian users to bypass censorship and minimize surveillance risks."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregation"
 content_type: "Guide"
 security_level: "High"
@@ -114,9 +115,9 @@ In Iran, users are often forced to install insecure apps for banking (`Hamrah Ca
 
 ## 4. Web Browsing & Privacy Extensions
 
-### Browser: Firefox (or Mull)
+### Browser: Firefox
 
-Avoid Google Chrome. Use **Firefox** or **Mull** (a hardened version of Firefox for Android).
+Avoid Google Chrome. Use **Firefox**.
 
 - **Configuration:** Set "Enhanced Tracking Protection" to _Strict_.
 - **DoH:** Enable "DNS over HTTPS" (e.g., Cloudflare or NextDNS) to bypass basic DNS-level censorship.
@@ -176,7 +177,7 @@ Keyboard apps can log keystrokes (passwords, messages).
 | :-------------- | :--------------------------------------------------- | :------------------------------------- | :------------------------------------------- |
 | **Messaging**   | SMS, WhatsApp, Telegram (Standard), **Rubika/Eitaa** | **Signal**, **Session**                | Use Signal Proxy; Session needs no SIM.      |
 | **Video**       | YouTube                                              | **NewPipe**, **Invidious**             | Download offline; bypass throttling.         |
-| **Browser**     | Chrome, Samsung Internet                             | **Firefox**, **Mull**, **Tor Browser** | Use uBlock Origin to save bandwidth/privacy. |
+| **Browser**     | Chrome, Samsung Internet                             | **Firefox**, **Tor Browser** | Use uBlock Origin to save bandwidth/privacy. |
 | **Social**      | Twitter, Reddit, Instagram                           | **Mastodon**, **Redlib**, **ProxiTok** | Access content without accounts/tracking.    |
 | **Cloud**       | Google Drive, Dropbox                                | **Syncthing**, **Proton Drive**        | P2P sync avoids central server censorship.   |
 | **Translation** | Google Translate                                     | **LibreTranslate**                     | Prevent text logging.                        |

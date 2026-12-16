@@ -25,7 +25,7 @@ source: "Raaznet Aggregated Resources"
 content_type: "Guide"
 security_level: "High"
 language: "English"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/مفاهیم-عبور-از-سانسور-و-مقابله-با-نظارت/ناشناسماندن-و-حفظ-حریم-خصوصی/digital-identity-management-and-pseudonymity"
 ---
@@ -129,7 +129,7 @@ If you must use one computer, separate identities using virtualization.
 
 ### Securing the Accounts
 
-- **2FA:** Enable Two-Factor Authentication on _every_ account. Use **TOTP apps** (Raivo, Aegis, Ente Auth) or **Hardware Keys** (YubiKey). **Do not use SMS 2FA** on Iranian networks, as operators can intercept codes.
+- **2FA:** Enable Two-Factor Authentication on _every_ account. Use **TOTP apps** (2FAS, Aegis, Ente Auth) or **Hardware Keys** (YubiKey). **Do not use SMS 2FA** on Iranian networks, as operators can intercept codes.
 - **Password Managers:** Use **Bitwarden** or **KeePassXC** to generate unique, complex passwords for every single identity. Never reuse passwords.
 
 ---
