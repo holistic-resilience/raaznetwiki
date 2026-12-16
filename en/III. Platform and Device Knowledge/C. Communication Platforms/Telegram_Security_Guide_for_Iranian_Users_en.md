@@ -22,6 +22,7 @@ topics:
     "Account Hardening",
   ]
 summary: "Comprehensive security guide for Iranian Telegram users, covering risks of third-party clients (forks), MTProto proxies, SMS interception, and essential privacy settings against state surveillance."
+last_updated: "2026-12-16"
 source: "Raaznet"
 content_type: "Educational Guide"
 security_level: "High"
@@ -39,6 +40,8 @@ Telegram is one of the most widely used communication platforms in Iran, serving
 This guide outlines critical steps to secure your Telegram account and communications specifically against threats present in the Iranian digital landscape.
 
 > **Critical Warning for Activists:** Telegram **Cloud Chats** (the default chat) are **not end-to-end encrypted**. Telegram can technically access these messages if compelled by authorities or if their servers are compromised. For highly sensitive, high-risk communication, use **Secret Chats** or switch to **Signal**.
+>
+> Since September 2024, Telegram's privacy policy says that if it receives a valid order from judicial authorities confirming you are a suspect in a criminal case, it may disclose your **IP address and phone number** after a legal review of the request.
 
 ---
 
@@ -117,11 +120,10 @@ State hackers often add a device to your account rather than changing the passwo
 
 ## 4. Privacy & Anonymity Features
 
-### Disable "People Nearby"
+### Limit Location Sharing
 
-This feature allows anyone close to you geographically to see your profile and distance. Security forces can use this to triangulate the location of protesters or gatherings.
+Telegram removed the "People Nearby" feature in September 2024. It let anyone close to you geographically see your profile and distance, which security forces could use to locate protesters or gatherings. Still restrict location access:
 
-- Ensure **People Nearby** is turned **OFF**.
 - Revoke "Location" permission for Telegram in your phone's Android/iOS settings unless you are actively using live location with a trusted contact.
 
 ### Disable Contact Syncing
