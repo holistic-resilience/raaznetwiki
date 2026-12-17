@@ -41,7 +41,7 @@ This guide outlines critical steps to secure your Telegram account and communica
 
 > **Critical Warning for Activists:** Telegram **Cloud Chats** (the default chat) are **not end-to-end encrypted**. Telegram can technically access these messages if compelled by authorities or if their servers are compromised. For highly sensitive, high-risk communication, use **Secret Chats** or switch to **Signal**.
 >
-> Since September 2024, Telegram's privacy policy says that if it receives a valid order from judicial authorities confirming you are a suspect in a criminal case, it may disclose your **IP address and phone number** after a legal review of the request.
+> Since September 2024, Telegram's privacy policy says that if it receives a valid order from judicial authorities confirming you are a suspect in a criminal case involving activity that breaks Telegram's terms of service, it may disclose your **IP address and phone number** after a legal review of the request.
 
 ---
 

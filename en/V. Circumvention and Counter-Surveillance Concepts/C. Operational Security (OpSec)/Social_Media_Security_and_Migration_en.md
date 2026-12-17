@@ -153,7 +153,7 @@ A decentralized network of independent servers.
 
 #### 2. Bluesky
 
-An alternative to X. Jack Dorsey started it as a Twitter-funded project in 2019; it is now an independent company, and Dorsey left its board in 2024.
+An alternative to X. Jack Dorsey announced it in 2019 as a Twitter-funded project, and Jay Graber built and runs it; it is now an independent company, and Dorsey left its board in 2024.
 
 - **Pros:** Familiar interface for X users, user-controlled moderation tools.
 - **Cons:** Still centralized in terms of company ownership, though the protocol is open.
