@@ -28,7 +28,7 @@ prerequisites:
     "Risk assessment",
   ]
 estimated_read_time: "20 minutes"
-last_updated: "2026-02-18"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/شناخت-پلتفرمها-و-تجهیزات/دستگاههای-موبایل-تلفن-همراه/mobile-security-for-high-risk-scenarios"
 ---
@@ -51,7 +51,7 @@ The most effective defense against device seizure is to ensure the device you ca
 
 A secondary phone minimizes the "blast radius" if confiscated.
 
-- **Hardware:** Acquire a mid-range Android (e.g., Samsung Galaxy A-series or a used Pixel) or an older iPhone (iPhone 8 or newer).
+- **Hardware:** Acquire a mid-range Android (e.g., Samsung Galaxy A-series or a used Pixel) or an older iPhone (iPhone 11 or newer, or iPhone SE 2nd generation or newer, so it runs the current iOS).
   - _Avoid:_ Obscure brands that may have pre-installed Chinese malware or lack security updates.
 - **Acquisition (Iran Context):**
   - Buying a SIM card in Iran requires a National ID (Melli Code), making anonymity impossible at the carrier level.
@@ -110,7 +110,7 @@ Signal is preferred over Telegram for high-risk communication because it is End-
 - **Registration Lock:** Enable this (Settings > Account) to prevent authorities from hijacking your account on another device using a stolen SMS code.
 - **Screen Security:** Enable "Screen Security" to prevent screenshots and hide the app content in the recent apps switcher.
 - **Notification Hiding:** Configure notifications to show "No Name or Content" on the lock screen.
-- **Keyboard Privacy:** Use an open-source keyboard (like OpenBoard) or disable "Personalized Learning" in Gboard to prevent the keyboard from learning sensitive words you type.
+- **Keyboard Privacy:** Use an open-source keyboard (like HeliBoard) or disable "Personalized Learning" in Gboard to prevent the keyboard from learning sensitive words you type.
 
 ### 2. Telegram (Iran Specifics)
 

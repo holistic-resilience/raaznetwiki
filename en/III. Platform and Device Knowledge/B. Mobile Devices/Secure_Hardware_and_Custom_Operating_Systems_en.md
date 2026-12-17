@@ -33,7 +33,7 @@ prerequisites:
     "Understanding of Android flashing",
   ]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-18"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/شناخت-پلتفرمها-و-تجهیزات/دستگاههای-موبایل-تلفن-همراه/secure-hardware-and-custom-operating-systems"
 ---
@@ -50,7 +50,7 @@ Software security relies entirely on hardware integrity. If the hardware is comp
 
 ### Recommended Device: Google Pixel
 
-Despite the irony of recommending a Google product for privacy, **Google Pixel** phones (specifically Pixel 6 and newer) are currently the only devices that meet the strict hardware security requirements for a truly secure setup.
+Despite the irony of recommending a Google product for privacy, **Google Pixel** phones are currently the only devices that meet the strict hardware security requirements for a truly secure setup. If you are buying one, choose a Pixel 8 or newer.
 
 - **Titan M2 Security Chip:** A dedicated hardware component that handles encryption keys and verified boot. It isolates your most sensitive data (like your passcode) from the main processor, making it extremely difficult for forensic tools (like Cellebrite used by Iranian authorities) to brute-force your password.
 - **Verified Boot with Custom Keys:** Unlike other brands, Pixels allow you to lock the bootloader with _custom_ cryptographic keys. This ensures that only your trusted operating system (e.g., GrapheneOS) can run on the device. If an attacker tries to tamper with the OS, the phone will refuse to boot.
@@ -79,7 +79,7 @@ Replacing the stock Android OS removes the "surveillance capitalism" layer (Goog
 
 ### Top Recommendation: GrapheneOS
 
-**GrapheneOS** is a hardened, privacy-focused mobile OS compatible _only_ with Google Pixel phones. It is widely considered the gold standard for high-risk mobile security.
+**GrapheneOS** is a hardened, privacy-focused mobile OS compatible _only_ with Google Pixel phones. It is widely considered the gold standard for high-risk mobile security. Motorola announced a partnership with GrapheneOS in March 2026, but its first supported phones are not expected before 2027.
 
 #### Why GrapheneOS for Iranian Users?
 
@@ -92,14 +92,6 @@ Replacing the stock Android OS removes the "surveillance capitalism" layer (Goog
   - **PIN Scrambling:** Moves the keypad numbers to random positions to prevent attackers from guessing your PIN based on fingerprint smudges on the screen.
   - **Duress Password:** You can set a specific "fake" PIN that, if entered, can wipe the device or open a dummy profile (though relying on this under physical threat carries extreme risks).
 
-### Alternative: DivestOS
-
-If you cannot afford a Pixel or already own a supported device (like an older OnePlus or Fairphone), **DivestOS** is a solid alternative.
-
-- **Pros:** Removes proprietary blobs, supports older hardware, focuses on debloating.
-- **Cons:** Security is lower than GrapheneOS (often cannot re-lock bootloader on non-Pixel devices).
-- **Use Case:** repurposing an old phone as a dedicated, offline media viewer or single-purpose secure device.
-
 > **Warning:** Avoid standard "Custom ROMs" like **LineageOS** for high-security needs. While good for privacy from Google, they often require an unlocked bootloader and run in "userdebug" mode, which weakens the device's physical security against police extraction tools.
 
 ---
@@ -108,7 +100,7 @@ If you cannot afford a Pixel or already own a supported device (like an older On
 
 ### Step 1: Procurement
 
-- Buy a **Google Pixel 6a, 7, or 8** (series). "a" series are cheaper and offer identical security features. If your budget allows, prefer the **Pixel 8 or newer**, which add Memory Tagging Extension (MTE) support for stronger exploit resistance.
+- Buy a **Google Pixel 8 or newer** (series). "a" series are cheaper and offer identical security features. The Pixel 8 and newer add Memory Tagging Extension (MTE) support for stronger exploit resistance and get 7 years of updates. Do not buy older models: the Pixel 6 and 6 Pro lost full support in October 2026, the Pixel 6a loses it in July 2027 and the Pixel 7 in October 2027.
 - Ideally, buy with cash or cryptocurrency. If buying in Iran, try to avoid linking the purchase to your primary identity if possible.
 
 ### Step 2: Installation
@@ -141,7 +133,7 @@ In Iran, the likelihood of a phone being physically inspected by Basij or securi
 
 ## Summary Checklist
 
-- [ ] **Hardware:** Google Pixel 6 or newer (Pixel 8 or newer preferred for MTE support).
+- [ ] **Hardware:** Google Pixel 8 or newer (for MTE support and long-term updates).
 - [ ] **OS:** GrapheneOS installed and bootloader LOCKED.
 - [ ] **Connectivity:** Wi-Fi only (preferred) or data-only SIM in a separate MiFi router.
 - [ ] **Apps:** Installed via Obtainium or Aurora Store (No Google Account signed in).
