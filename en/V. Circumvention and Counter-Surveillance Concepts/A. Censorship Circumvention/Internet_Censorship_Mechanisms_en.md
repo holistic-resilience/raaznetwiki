@@ -12,6 +12,7 @@ topics:
     "Throttling",
   ]
 summary: "A comprehensive technical overview of how the Islamic Republic of Iran implements internet censorship, including the National Information Network (NIN), DPI, and protocol whitelisting."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated Research"
 content_type: "Educational Guide"
 security_level: "Informational"
@@ -48,7 +49,8 @@ All international traffic entering or leaving Iran must pass through the **Telec
 Often called the "Halal Internet" or **SHOMA**, the NIN is an isolated domestic intranet designed to function independently of the global internet.
 
 - **Dual-Stack Architecture:** Iranian users are effectively on two networks simultaneously: the global internet and the domestic NIN.
-- **The "Shutdown" Strategy:** During protests, authorities can sever connections to the global internet while keeping the NIN operational. This keeps domestic banking, government services, and approved apps (like domestic messengers) running, minimizing economic damage while cutting off communication with the outside world.
+- **The "Shutdown" Strategy:** During protests, authorities can sever connections to the global internet while keeping the NIN operational. This keeps domestic banking, government services, and approved apps (like domestic messengers) running, minimizing economic damage while cutting off communication with the outside world. Authorities imposed a near-total blackout on 8 January 2026 during nationwide protests, and a second national shutdown from 28 February 2026 when the war began. That one lasted about three months, until a partial restoration on 26 May 2026.
+- **Tiered Access (2026):** During the 2026 shutdowns, authorities restored global access first to favoured groups. Holders of so-called "white SIMs" and subscribers to a paid "Internet Pro" service could reach international sites, while ordinary users stayed heavily restricted. Iranians call this "class-based internet" (_Internet-e Tabaghati_).
 - **Price Discrimination:** To encourage users to stay within the NIN, traffic to domestic websites is often priced significantly lower (e.g., 50% cheaper) than international traffic.
 
 ---

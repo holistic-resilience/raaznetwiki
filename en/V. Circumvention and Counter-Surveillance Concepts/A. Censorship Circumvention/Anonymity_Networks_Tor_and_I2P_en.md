@@ -23,6 +23,7 @@ topics:
     "Censorship Circumvention",
   ]
 summary: "Comprehensive guide to using Tor and I2P for anonymity and censorship circumvention in Iran, featuring updated strategies for 2026 including WebTunnel and Snowflake."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated Resources"
 content_type: "Guide"
 security_level: "High"
@@ -66,7 +67,7 @@ Direct connections to the Tor network are almost universally blocked in Iran. Yo
 | **WebTunnel**  | **Highly Recommended** | Mimics encrypted web traffic (HTTPS/WebSocket). It is currently the most resilient method against Iran's Deep Packet Inspection (DPI) and "whitelist" filtering. |
 | **Snowflake**  | **Variable**           | Uses temporary proxies run by volunteers in browsers. Effective during standard filtering but may fail during "total blackout" or aggressive whitelist phases.   |
 | **obfs4**      | **Restricted**         | Standard obfuscation. Public obfs4 bridges are often blocked. Works best if you obtain a **private** bridge.                                                     |
-| **Meek-Azure** | **Slow/Emergency**     | Routes traffic through Microsoft Azure. Very slow but hard to block without blocking Microsoft services.                                                         |
+| **meek**       | **Slow/Emergency**     | Formerly "meek-azure". It no longer runs on Microsoft Azure: Tor Browser now lists it as "meek" and routes it through the CDN77 network. Very slow.            |
 
 ### How to Get Working Bridges
 
@@ -161,7 +162,7 @@ During periods like the January 2026 blackouts, Iran often blocks all traffic ex
 
 - **Snowflake** often fails here because the signaling servers are blocked.
 - **WebTunnel** is your best bet, as it looks like traffic to a valid HTTPS site.
-- **Intranets:** If international traffic is 0%, no tool will work. In these cases, look for **mesh messengers** (like Briar) or physical data exchange (Sneakernet).
+- **Intranets:** If international traffic is 0%, no tool will work. In these cases, look for **mesh messengers** (like Briar) or physical data exchange (Sneakernet). During the January 2026 shutdown, the Tor Project reported that all of its pluggable transports, including obfs4, Snowflake and WebTunnel, were affected and Iranian user counts fell almost to zero. All three recovered once the shutdown eased.
 
 ### Risk Assessment
 

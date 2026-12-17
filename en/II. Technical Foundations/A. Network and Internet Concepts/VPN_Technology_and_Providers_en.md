@@ -22,6 +22,7 @@ topics:
     "Secure Communications",
   ]
 summary: "Comprehensive guide to VPN technology, its role in privacy and censorship circumvention (specifically for Iran), selection criteria, and recommended providers with obfuscation capabilities."
+last_updated: "2026-12-16"
 source: "RaazNet Aggregated Resources"
 content_type: "Educational Guide"
 security_level: "Informational"
@@ -88,10 +89,10 @@ Using a VPN means you are trusting the provider with all your internet traffic. 
 Avoid free VPN services. Running a VPN infrastructure costs money. If the service is free, they are likely monetizing by:
 
 - Selling your browsing data to advertisers.
-- Injecting malware or tracking cookies.
+- Injecting malware or tracking cookies. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" carrying the MarkiRAT spyware (reported by Recorded Future in July 2026).
 - Acting as a honeypot for surveillance.
 
-> **Critical Warning:** Never use domestic Iranian VPNs (often sold with "legal" permits). These are state-controlled and provide zero privacy; they merely act as a monitored gateway to the internet.
+> **Critical Warning:** Never use domestic Iranian VPNs (often sold with "legal" permits). These are state-controlled and provide zero privacy; they merely act as a monitored gateway to the internet. A Supreme Council of Cyberspace resolution published in February 2024 prohibits using VPNs without legal authorization, though it sets no specific penalty for users. In 2026, authorities warned VPN users by SMS that they could face prosecution, and in April 2026 police arrested people accused of selling VPNs.
 
 ## Selection Criteria
 
@@ -112,10 +113,10 @@ Based on privacy audits, transparency, and resistance to censorship, we recommen
 - **Jurisdiction:** Sweden.
 - **Privacy:** No email required (account number only). Accepts Cash and Monero.
 - **Censorship Resistance:**
-  - Supports **Shadowsocks** and **V2Ray** bridges (via app settings) to bypass blocking.
+  - Supports **Shadowsocks**, **UDP-over-TCP**, **QUIC** and **LWO** (Lightweight WireGuard Obfuscation) modes (via app settings) to bypass blocking.
   - **UDP-over-TCP** obfuscation.
 - **Pros:** Highly transparent, flat pricing, strong audit history.
-- **Cons:** Port forwarding removed (affects some P2P). **Note:** Mullvad is phasing out OpenVPN entirely — its servers stop accepting OpenVPN connections in January 2026, leaving WireGuard (used inside its obfuscation modes) as the only option.
+- **Cons:** Port forwarding removed (affects some P2P). **Note:** Mullvad removed OpenVPN entirely on 15 January 2026, along with its OpenVPN-based bridge mode. WireGuard (used inside its obfuscation modes) is now the only option.
 
 ### 2. IVPN
 
@@ -142,7 +143,7 @@ Based on privacy audits, transparency, and resistance to censorship, we recommen
 ### Protocols
 
 - **WireGuard:** Modern, fast, and secure. However, its distinct traffic fingerprint is easily blocked in Iran. Use it only inside an obfuscated tunnel (e.g., Shadowsocks).
-- **OpenVPN (TCP):** Slower but harder to distinguish from regular HTTPS traffic, especially on port 443. Note that some providers (e.g., Mullvad) are dropping OpenVPN support, so verify your provider still offers it if you rely on this.
+- **OpenVPN (TCP):** Slower but harder to distinguish from regular HTTPS traffic, especially on port 443. Note that some providers have dropped OpenVPN support (Mullvad removed it in January 2026), so verify your provider still offers it if you rely on this.
 - **Stealth/Obfuscated:** Always enable this in Iran to avoid DPI blocking.
 
 ### Kill Switch

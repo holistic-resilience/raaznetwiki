@@ -22,6 +22,7 @@ topics:
     "DNS Leaks",
   ]
 summary: "A complete guide to understanding, choosing, and using VPNs to bypass the Filtering system in Iran while maintaining digital privacy."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated Wiki"
 content_type: "Educational Guide"
 security_level: "High"
@@ -89,7 +90,7 @@ Based on security audits and resistance to censorship, the following providers a
   - **Cons:** High profile target for blocking.
 - **Mullvad:**
   - **Pros:** Industry leader in privacy (no email required), accepts crypto/cash, highly transparent.
-  - **Cons:** Standard app often blocked in Iran. Requires manual configuration with **Shadowsocks bridges** or **v2ray plugins** to function reliably.
+  - **Cons:** Standard app often blocked in Iran. Since 15 January 2026 Mullvad supports only WireGuard, and its OpenVPN-based bridge mode is gone. Turn on an anti-censorship option in the app's settings instead (**Shadowsocks**, **QUIC**, **UDP-over-TCP** or **LWO**).
 - **IVPN:**
   - **Pros:** Audited no-logs policy, supports V2Ray obfuscation for censorship resistance.
   - **Cons:** Premium pricing, no free tier.
@@ -107,10 +108,10 @@ For users facing severe blocking, self-hosted VPNs are often the most reliable s
 Avoid random free VPNs found on app stores (often called "SuperVPN," "FastVPN," etc.).
 
 - **Data Selling:** They often monetize by selling your browsing data to third parties.
-- **Malware:** High risk of spyware injection.
+- **Malware:** High risk of spyware injection. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" carrying the MarkiRAT spyware (reported by Recorded Future in July 2026).
 - **Lack of Obfuscation:** They rarely invest in the technology needed to bypass sophisticated censorship.
 
-> **Exception:** Trusted free tools like **Psiphon** and **Lantern** receive funding to aid internet freedom. They are safe to use for access, but offer less privacy than paid/self-hosted options (they may log connection metadata).
+> **Exception:** Trusted free tools like **Psiphon** and **Lantern** receive funding to aid internet freedom. They are safe to use for access, but offer less privacy than paid/self-hosted options (they may log connection metadata). During the 2026 shutdowns, Iranians outside the country shared their bandwidth with users inside through Psiphon's **Conduit** app.
 
 ---
 
@@ -156,7 +157,7 @@ If your VPN fails to connect:
 
 1.  **Switch Protocols:** Change from WireGuard/OpenVPN to **Stealth**, **WStunnel**, or **Shadowsocks**.
 2.  **Change Servers:** Specific IP ranges are often blocked. Try servers in less popular locations (e.g., Sweden, Switzerland) rather than the US or UK.
-3.  **Use Bridges:** If using Tor or Mullvad, configure a Bridge. This adds an entry point that is not publicly listed and harder for censors to block.
+3.  **Use Bridges:** If using Tor, configure a Bridge. This adds an entry point that is not publicly listed and harder for censors to block. In Mullvad, use an anti-censorship option (Shadowsocks, QUIC, UDP-over-TCP or LWO) instead; its bridge mode was removed along with OpenVPN.
 4.  **Local Network Issues:** Ensure your "Private DNS" setting in Android/iOS is not conflicting with the VPN's DNS.
 
 ---
