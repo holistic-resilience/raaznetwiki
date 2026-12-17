@@ -124,7 +124,7 @@ If you must use one computer, separate identities using virtualization.
 1.  **Search Yourself:** Perform a "self-dox." Search your real name, username, and phone numbers in Google, DuckDuckGo, and Iranian people-search databases.
 2.  **Audit Old Accounts:** Delete old forums, blogs, or social media accounts that might link your pseudonym to your real life (e.g., an old Instagram post where you tagged your location).
 3.  **Metadata Management:** Before uploading photos or videos (especially of protests), strip the metadata (EXIF).
-    - **Tools:** [ObscuraCam](https://guardianproject.info/apps/obscuracam/) (Android), [Scrambled Exif](https://f-droid.org/packages/com.cannibal_vox.scrambled_exif/) (Android), or **ExifCleaner** (Desktop).
+    - **Tools:** [ObscuraCam](https://guardianproject.info/apps/obscuracam/) (Android), [Scrambled Exif](https://f-droid.org/packages/com.jarsilio.android.scrambledeggsif/) (Android), or **ExifCleaner** (Desktop).
     - **Warning:** Most social media platforms strip metadata automatically _upon upload_, but the file might still be intercepted during upload or seized from your device.
 
 ### Securing the Accounts

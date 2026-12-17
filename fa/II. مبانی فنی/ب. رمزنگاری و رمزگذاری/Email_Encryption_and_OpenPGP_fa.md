@@ -122,9 +122,9 @@ other_languages:
 - **امنیت:** کلیدهای خصوصی شما را روی سیستم محلی نگه می‌دارد، نه روی سرور.
 - **پیکربندی:** حساب خود را از طریق POP3 (برای حذف ایمیل از سرور) یا IMAP تنظیم کنید، سپس در تنظیمات "End-to-End Encryption" یک جفت کلید تولید کنید.
 
-#### ۲. کی-۹ میل / تاندربرد اندروید (K-9 Mail)
+#### ۲. Thunderbird for Android (نام قبلی: K-9 Mail)
 
-برای کاربران اندروید، Thunderbird for Android کلاینت استاندارد متن‌باز است. این برنامه جایگزین K-9 Mail شده و نام K-9 Mail در اکتبر ۲۰۲۴ به Thunderbird for Android تغییر کرد.
+برای کاربران اندروید، Thunderbird for Android کلاینت استاندارد متن‌باز است. K-9 Mail در اکتبر ۲۰۲۴ به Thunderbird for Android تبدیل شد.
 
 - **یکپارچگی:** با **OpenKeychain** کار می‌کند؛ اپلیکیشنی جداگانه که کلیدهای PGP شما را در اندروید مدیریت می‌کند.
 - **راه‌اندازی:** هر دو برنامه Thunderbird for Android و OpenKeychain را نصب کنید. کلیدهای خود را در OpenKeychain بسازید و سپس پشتیبانی OpenPGP را در تنظیمات رمزگذاری سرتاسری (End-to-end encryption) حساب فعال کنید.

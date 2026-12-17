@@ -105,8 +105,8 @@ Turn **Off** "My Ad Center" / Ad Personalization. While this doesn't stop tracki
 
 Gmail is not end-to-end encrypted. Google has the technical ability to read your emails, and anyone who hacks your account can read everything.
 
-- **Use a Mail Client:** Instead of the web interface, use a client like **Thunderbird** (PC) or **K-9 Mail** (Android). These allow you to download emails for offline access and easily integrate PGP encryption.
-- **End-to-End Encryption (PGP):** For sensitive communication, use **Mailvelope** (browser extension) or PGP integration in Thunderbird/K-9 Mail. This ensures that even if Google or a hacker accesses your inbox, they only see scrambled text.
+- **Use a Mail Client:** Instead of the web interface, use a client like **Thunderbird** (PC) or **Thunderbird for Android**. These allow you to download emails for offline access and easily integrate PGP encryption.
+- **End-to-End Encryption (PGP):** For sensitive communication, use **Mailvelope** (browser extension) or PGP integration in Thunderbird. This ensures that even if Google or a hacker accesses your inbox, they only see scrambled text.
 - **Disable Smart Features:** In Gmail settings, turn off "Smart features and personalization." This stops Google from scanning your email content to offer "smart" suggestions.
 - **Block Remote Images:** Configure Gmail to "Ask before displaying external images." Loading images can reveal your IP address and confirm you opened the email to the sender (tracking pixels).
 

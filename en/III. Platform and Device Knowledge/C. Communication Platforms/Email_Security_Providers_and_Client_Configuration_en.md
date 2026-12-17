@@ -109,7 +109,7 @@ Thunderbird is free, open-source, and supports advanced privacy configurations.
 
 ### Recommended Mobile Clients (Android)
 
-#### **K-9 Mail (Becoming Thunderbird for Android)**
+#### **Thunderbird for Android (formerly K-9 Mail)**
 
 - **Features:** Open-source, supports multiple accounts, supports OpenPGP via the **OpenKeychain** app.
 - **Security:** Does not track you.
@@ -126,7 +126,7 @@ Thunderbird is free, open-source, and supports advanced privacy configurations.
 
 ### What OpenPGP Protects
 
-If you use PGP encryption (available in Proton, Mailbox, Thunderbird, K-9):
+If you use PGP encryption (available in Proton, Mailbox, Thunderbird, Thunderbird for Android):
 
 - **Protected:** The body of the message and attachments.
 - **NOT Protected:** The "Subject" line, the sender/recipient address, and the timestamp.

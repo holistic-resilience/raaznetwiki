@@ -123,13 +123,13 @@ Mobile data is often the most vulnerable during an arrest.
 
 ### Signal (Critical)
 
-Signal messages are **not** stored on Signal's servers. If you lose your phone, you lose your chats unless you have a backup.
+Signal messages are **not** stored on Signal's servers unless you turn on Signal Secure Backups, which are end-to-end encrypted. If you lose your phone, you lose your chats unless you have a backup.
 
 - **Android:**
   1.  Settings > Backups > On-device backups > **Turn On**, then choose a folder.
-  2.  **Write down the 64-character recovery key.** This is the _only_ key to your data. (Backups made with older Signal versions use a 30-digit passphrase instead.)
+  2.  **Write down the recovery key.** This is the _only_ key to your data. (Backups made with older Signal versions use a 30-digit passphrase instead.)
   3.  Backup files are created in that folder on your phone.
-  4.  **Crucial Step:** Move this file off your phone (to a PC or USB) regularly. If the phone is seized, the internal backup is lost with it.
+  4.  **Crucial Step:** Move this backup folder off your phone (to a PC or USB) regularly. If the phone is seized, the internal backup is lost with it.
 - **iOS & Desktop:** Since Signal 8.30 (September 2026), Signal for iOS and Desktop can also make encrypted on-device backups, protected by a recovery key. Move these off the device regularly, as above.
 - **Signal Secure Backups:** Optional encrypted backups stored on Signal's servers (Android since September 2025, iOS since November 2025). They also use a 64-character recovery key. If you lose the key, Signal cannot restore your backup.
 

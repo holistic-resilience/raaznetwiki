@@ -136,7 +136,7 @@ Do not rely on your Iranian phone number for critical identity verification.
 
 Never use SMS for Two-Factor Authentication if an alternative exists.
 
-- **Use TOTP:** Use authenticator apps like **Aegis** (Android) or **Ente Auth** (iOS).
+- **Use TOTP:** Use authenticator apps like **Aegis** (Android) or **2FAS** or **Ente Auth** (iOS).
 - **Use FIDO/Passkeys:** Hardware keys (YubiKey) or on-device Passkeys are immune to SIM interception.
 
 #### C. SIM PIN (Limited Utility)

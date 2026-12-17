@@ -122,9 +122,9 @@ Mozilla Thunderbird is the recommended email client for desktop users.
 - **Security:** Keeps your private keys on your local machine, not on a server.
 - **Configuration:** Set up your account via POP3 (to remove mail from the server) or IMAP, then generate a key pair in the "End-to-End Encryption" settings.
 
-#### 2. K-9 Mail / Thunderbird for Android (Mobile)
+#### 2. Thunderbird for Android (formerly K-9 Mail)
 
-For Android users, Thunderbird for Android is the standard open-source client. It replaced K-9 Mail, which was rebranded as Thunderbird for Android in October 2024.
+For Android users, Thunderbird for Android is the standard open-source client. K-9 Mail became Thunderbird for Android in October 2024.
 
 - **Integration:** Works with **OpenKeychain**, a separate app that manages your PGP keys on Android.
 - **Setup:** Install both Thunderbird for Android and OpenKeychain. Create your keys in OpenKeychain, then enable OpenPGP support in the account's end-to-end encryption settings.
