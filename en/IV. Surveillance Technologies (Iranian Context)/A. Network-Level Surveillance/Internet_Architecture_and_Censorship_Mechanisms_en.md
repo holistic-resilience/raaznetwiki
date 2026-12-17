@@ -137,7 +137,7 @@ When civil unrest occurs, the state escalates from filtering to disconnection.
 
 ### The "White-Listing" Model
 
-During major shutdowns (like in 2019, 2022, and the two 2026 shutdowns: from 8 January during the protests, and from 28 February to a partial restoration on 26 May during the war), the internet is not simply "unplugged."
+During major shutdowns (like in 2019, 2022, June 2025 during the 12-day war, and the two 2026 shutdowns: from 8 January during the protests, and from 28 February to a partial restoration on 26 May during the war), the internet is not simply "unplugged."
 
 - **The Intranet Remains:** The NIN remains active. Users can open Iranian apps, transfer money, and visit government sites.
 - **The Global Cut:** International traffic is dropped at the TIC gateway.

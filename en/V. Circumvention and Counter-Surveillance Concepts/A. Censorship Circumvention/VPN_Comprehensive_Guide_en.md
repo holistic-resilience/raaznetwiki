@@ -108,7 +108,7 @@ For users facing severe blocking, self-hosted VPNs are often the most reliable s
 Avoid random free VPNs found on app stores (often called "SuperVPN," "FastVPN," etc.).
 
 - **Data Selling:** They often monetize by selling your browsing data to third parties.
-- **Malware:** High risk of spyware injection. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" (reported by Recorded Future in 2026).
+- **Malware:** High risk of spyware injection. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" carrying the MarkiRAT spyware (reported by Recorded Future in July 2026).
 - **Lack of Obfuscation:** They rarely invest in the technology needed to bypass sophisticated censorship.
 
 > **Exception:** Trusted free tools like **Psiphon** and **Lantern** receive funding to aid internet freedom. They are safe to use for access, but offer less privacy than paid/self-hosted options (they may log connection metadata). During the 2026 shutdowns, Iranians outside the country shared their bandwidth with users inside through Psiphon's **Conduit** app.

@@ -89,10 +89,10 @@ Using a VPN means you are trusting the provider with all your internet traffic. 
 Avoid free VPN services. Running a VPN infrastructure costs money. If the service is free, they are likely monetizing by:
 
 - Selling your browsing data to advertisers.
-- Injecting malware or tracking cookies. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" (reported by Recorded Future in 2026).
+- Injecting malware or tracking cookies. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" carrying the MarkiRAT spyware (reported by Recorded Future in July 2026).
 - Acting as a honeypot for surveillance.
 
-> **Critical Warning:** Never use domestic Iranian VPNs (often sold with "legal" permits). These are state-controlled and provide zero privacy; they merely act as a monitored gateway to the internet. A Supreme Council of Cyberspace resolution published in February 2024 prohibits using VPNs without legal authorization, though it sets no penalty for users, and in April 2026 police arrested people accused of selling VPNs.
+> **Critical Warning:** Never use domestic Iranian VPNs (often sold with "legal" permits). These are state-controlled and provide zero privacy; they merely act as a monitored gateway to the internet. A Supreme Council of Cyberspace resolution published in February 2024 prohibits using VPNs without legal authorization, though it sets no specific penalty for users. In 2026, authorities warned VPN users by SMS that they could face prosecution, and in April 2026 police arrested people accused of selling VPNs.
 
 ## Selection Criteria
 
@@ -113,7 +113,7 @@ Based on privacy audits, transparency, and resistance to censorship, we recommen
 - **Jurisdiction:** Sweden.
 - **Privacy:** No email required (account number only). Accepts Cash and Monero.
 - **Censorship Resistance:**
-  - Supports **Shadowsocks**, **QUIC** and **LWO** (Lightweight WireGuard Obfuscation) modes (via app settings) to bypass blocking.
+  - Supports **Shadowsocks**, **UDP-over-TCP**, **QUIC** and **LWO** (Lightweight WireGuard Obfuscation) modes (via app settings) to bypass blocking.
   - **UDP-over-TCP** obfuscation.
 - **Pros:** Highly transparent, flat pricing, strong audit history.
 - **Cons:** Port forwarding removed (affects some P2P). **Note:** Mullvad removed OpenVPN entirely on 15 January 2026, along with its OpenVPN-based bridge mode. WireGuard (used inside its obfuscation modes) is now the only option.

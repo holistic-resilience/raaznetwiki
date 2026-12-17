@@ -67,7 +67,7 @@ A VPN creates an encrypted tunnel between your device and a server outside Iran.
 
 In Iran, thousands of "free" VPNs circulate on Telegram and third-party app stores. **Avoid these.**
 
-- **Malware:** Many contain spyware used to log user activity. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" (reported by Recorded Future in 2026).
+- **Malware:** Many contain spyware used to log user activity. Iran-linked groups have spread Android spyware disguised as VPN apps, such as **DCHSpy** (reported by Lookout in July 2025) and a fake "Pis2ray VPN" carrying the MarkiRAT spyware (reported by Recorded Future in July 2026).
 - **Data Selling:** Free services often monetize by selling user traffic data.
 - **State-Run Honeypots:** Some free VPNs are operated by intelligence agencies to identify dissidents.
 
