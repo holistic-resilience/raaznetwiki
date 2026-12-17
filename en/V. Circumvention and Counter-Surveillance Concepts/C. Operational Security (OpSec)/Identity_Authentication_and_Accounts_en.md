@@ -28,7 +28,7 @@ language: "English"
 prerequisites:
   ["Basic digital literacy", "Access to circumvention tools (VPN/Tor)"]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/مفاهیم-عبور-از-سانسور-و-مقابله-با-نظارت/امنیت-عملیاتی-opsec/identity-authentication-and-accounts"
 ---
@@ -74,7 +74,7 @@ Telecommunication providers in Iran (MCI, Irancell, Rightel) are legally require
 
 1.  **Authenticator Apps (TOTP):** These generate codes offline on your device. Even if the internet is cut, you can still log in.
     - **Android:** [Aegis Authenticator](https://getaegis.app/) (Free, Open Source, Encrypted backups).
-    - **iOS:** [Raivo OTP](https://raivo-otp.com/) or [Ente Auth](https://ente.io/auth/).
+    - **iOS:** [2FAS](https://2fas.com/) or [Ente Auth](https://ente.io/auth/).
 2.  **Hardware Security Keys:** Physical USB/NFC keys (like YubiKey) are the gold standard. They are immune to phishing. However, they can be difficult to purchase anonymously in Iran and may be confiscated during physical searches.
 3.  **Passkeys:** A newer standard that replaces passwords entirely using cryptography stored on your device. Use this wherever supported (e.g., Google, GitHub).
 

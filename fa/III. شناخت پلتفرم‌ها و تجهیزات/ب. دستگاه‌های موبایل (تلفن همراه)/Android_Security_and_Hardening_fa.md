@@ -28,7 +28,7 @@ source: "Raaznet Aggregated Resources"
 content_type: "Configuration Guide"
 security_level: "High"
 language: "Persian"
-last_updated: "2026-02-18"
+last_updated: "2026-12-16"
 prerequisites: ["Basic Android familiarity", "Access to device settings"]
 estimated_read_time: "20 minutes"
 other_languages:
@@ -199,7 +199,7 @@ other_languages:
 | 🟠 **بالا**  | مهاجرت به **Aurora Store** و **Obtainium**؛ اجتناب از کافه بازار. |
 | 🟠 **بالا**  | حذف شناسه تبلیغاتی (Advertising ID).                              |
 | 🟡 **متوسط** | فعال‌سازی کاشی "Sensors Off" برای حریم خصوصی سریع.                |
-| 🟡 **متوسط** | تغییر مرورگر پیش‌فرض به **Brave** یا **Mull** (فایرفاکس امن‌شده). |
+| 🟡 **متوسط** | تغییر مرورگر پیش‌فرض به **Brave**. |
 
 ---
 

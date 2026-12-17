@@ -6,6 +6,7 @@ difficulty: "Intermediate"
 audience: [General Public, Activists, Journalists]
 topics: ["Digital Privacy", "Censorship Circumvention", "FOSS Alternatives"]
 summary: "لیستی گلچین شده از جایگزین‌های نرم‌افزاری حافظ حریم خصوصی، ویژه کاربران ایرانی برای عبور از سد سانسور و به حداقل رساندن خطرات نظارتی."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregation"
 content_type: "Guide"
 security_level: "High"
@@ -107,9 +108,9 @@ other_languages:
 
 ## ۴. وب‌گردی و افزونه‌های حریم خصوصی
 
-### مرورگر: فایرفاکس (یا Mull)
+### مرورگر: فایرفاکس
 
-از گوگل کروم دوری کنید. از **Firefox** یا **Mull** (نسخه امن‌سازی شده فایرفاکس برای اندروید) استفاده کنید.
+از گوگل کروم دوری کنید. از **Firefox** استفاده کنید.
 
 - **پیکربندی:** گزینه "Enhanced Tracking Protection" را روی _Strict_ قرار دهید.
 - **DoH:** قابلیت "DNS over HTTPS" (مثلاً Cloudflare یا NextDNS) را فعال کنید تا از سد سانسورهای اولیه سطح DNS عبور کنید.
@@ -169,7 +170,7 @@ other_languages:
 | :-------------- | :---------------------------------------------- | :------------------------------------- | :--------------------------------------------------------- |
 | **پیام‌رسان**   | SMS, WhatsApp, Telegram (عادی), **روبیکا/ایتا** | **Signal**, **Session**                | استفاده از Signal Proxy؛ سشن بدون سیم‌کارت.                |
 | **ویدئو**       | YouTube                                         | **NewPipe**, **Invidious**             | دانلود آفلاین؛ دور زدن کندی سرعت.                          |
-| **مرورگر**      | Chrome, Samsung Internet                        | **Firefox**, **Mull**, **Tor Browser** | استفاده از uBlock Origin برای ذخیره پهنای باند/حریم خصوصی. |
+| **مرورگر**      | Chrome, Samsung Internet                        | **Firefox**, **Tor Browser** | استفاده از uBlock Origin برای ذخیره پهنای باند/حریم خصوصی. |
 | **اجتماعی**     | Twitter, Reddit, Instagram                      | **Mastodon**, **Redlib**, **ProxiTok** | دسترسی به محتوا بدون اکانت/ردیابی.                         |
 | **فضای ابری**   | Google Drive, Dropbox                           | **Syncthing**, **Proton Drive**        | همگام‌سازی P2P از سانسور سرور مرکزی جلوگیری می‌کند.        |
 | **ترجمه**       | Google Translate                                | **LibreTranslate**                     | جلوگیری از ذخیره (لاگ) شدن متن.                            |

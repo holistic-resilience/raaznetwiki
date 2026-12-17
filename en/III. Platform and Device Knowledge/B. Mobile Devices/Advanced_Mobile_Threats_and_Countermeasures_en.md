@@ -29,7 +29,7 @@ language: "English"
 prerequisites:
   ["Basic mobile security knowledge", "Familiarity with 2FA and encryption"]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-18"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/شناخت-پلتفرمها-و-تجهیزات/دستگاههای-موبایل-تلفن-همراه/advanced-mobile-threats-and-countermeasures"
 ---
@@ -136,7 +136,7 @@ Do not rely on your Iranian phone number for critical identity verification.
 
 Never use SMS for Two-Factor Authentication if an alternative exists.
 
-- **Use TOTP:** Use authenticator apps like **Aegis** (Android) or **Raivo** (iOS).
+- **Use TOTP:** Use authenticator apps like **Aegis** (Android) or **2FAS** or **Ente Auth** (iOS).
 - **Use FIDO/Passkeys:** Hardware keys (YubiKey) or on-device Passkeys are immune to SIM interception.
 
 #### C. SIM PIN (Limited Utility)

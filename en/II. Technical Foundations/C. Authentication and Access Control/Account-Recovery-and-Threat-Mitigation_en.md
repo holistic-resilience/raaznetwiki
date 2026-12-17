@@ -15,6 +15,7 @@ difficulty: "Intermediate"
 audience: [Journalists, Activists, General Public]
 topics: ["Digital Security", "Incident Response", "Threat Mitigation"]
 summary: "A comprehensive guide on detecting account compromise, executing immediate recovery steps, and mitigating high-risk threats like SIM swapping and state-sponsored surveillance in the Iranian context."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated Resources"
 content_type: "Guide"
 security_level: "High"
@@ -93,7 +94,7 @@ This means the state can intercept SMS verification codes (SS7 attacks) or issue
 ### Defense Strategies
 
 1.  **Disable SMS 2FA:** Wherever possible, remove your phone number as a method for Two-Factor Authentication.
-2.  **Use App-Based Authentication (TOTP):** Switch to apps like **Ente Auth**, **Aegis** (Android), or **Raivo/Strongbox** (iOS). These generate codes locally on your device and cannot be intercepted via the mobile network.
+2.  **Use App-Based Authentication (TOTP):** Switch to apps like **Ente Auth**, **Aegis** (Android), or **2FAS/Strongbox** (iOS). These generate codes locally on your device and cannot be intercepted via the mobile network.
 3.  **Use Hardware Keys:** The strongest protection is a physical security key (YubiKey, Nitrokey). This prevents remote attacks entirely.
 4.  **Google Voice / Virtual Numbers:** If a service _requires_ a phone number, try using a VoIP number (like Google Voice) secured by a Google account with a hardware key. Avoid using your real Iranian mobile number for sensitive accounts (Telegram, Signal, Twitter).
 

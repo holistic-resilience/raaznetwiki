@@ -22,6 +22,7 @@ topics:
     "Anti-Surveillance",
   ]
 summary: "A comprehensive guide on separating digital identities to minimize risk, specifically tailored for the Iranian threat landscape. Covers compartmentalization strategies, email aliasing, phone number management, and metadata removal."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated Resources"
 content_type: "Educational Guide"
 security_level: "High"
@@ -169,5 +170,5 @@ The Islamic Republic uses sophisticated social engineering and AI to compromise 
 2.  [ ] **Isolate:** Move sensitive accounts (Twitter, Telegram, Signal) off your +98 number. Use virtual numbers.
 3.  [ ] **Alias:** Set up SimpleLogin or Addy.io. Replace your email on non-essential services with aliases.
 4.  [ ] **Clean:** Install **Scrambled Exif** or **MAT2**. Scrub metadata from all media before sharing.
-5.  [ ] **Verify:** Ensure **2FA** is enabled on everything, using an app (Aegis, Raivo, Ente Auth) or a hardware key (YubiKey), **never SMS**.
+5.  [ ] **Verify:** Ensure **2FA** is enabled on everything, using an app (Aegis, 2FAS, Ente Auth) or a hardware key (YubiKey), **never SMS**.
 6.  [ ] **Separate:** Create a separate browser profile or use a different browser entirely for political/activist browsing.

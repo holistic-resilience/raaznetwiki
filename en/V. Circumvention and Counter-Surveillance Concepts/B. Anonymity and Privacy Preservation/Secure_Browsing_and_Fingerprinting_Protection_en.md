@@ -29,7 +29,7 @@ security_level: "High"
 language: "English"
 prerequisites: ["Basic computer literacy", "Ability to install software"]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/مفاهیم-عبور-از-سانسور-و-مقابله-با-نظارت/ناشناسماندن-و-حفظ-حریم-خصوصی/secure-browsing-and-fingerprinting-protection"
 ---
@@ -130,7 +130,7 @@ Every extension you install changes your browser fingerprint, making you more un
 
 This is not just an ad-blocker; it is a "wide-spectrum content blocker." It is the single most effective tool for removing trackers and malicious scripts.
 
-- **Available for:** Firefox, Chrome, Edge, Brave (though Brave has built-in shields).
+- **Available for:** Firefox and Brave (though Brave has built-in shields). Chrome has disabled the full extension, and Microsoft Edge began phasing it out in 2026; on those browsers only **uBlock Origin Lite**, a more limited version, keeps working.
 - **Why for Iran:** It blocks tracking scripts used by both foreign ad-tech and domestic surveillance tools. It also saves bandwidth (expensive in Iran) by blocking heavy ads.
 - **Warning:** Ensure you install **uBlock Origin** (by Raymond Hill), _not_ "uBlock" or "uBlock Plus."
 

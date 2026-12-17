@@ -23,6 +23,7 @@ topics:
     "Email Clients",
   ]
 summary: "A comprehensive guide to securing email communications in high-risk environments. Covers the limitations of standard email, the implementation of OpenPGP, and recommended providers and tools for Iranian users."
+last_updated: "2026-12-16"
 source: "Raaznet Wiki"
 content_type: "Guide"
 security_level: "High"
@@ -121,12 +122,12 @@ Mozilla Thunderbird is the recommended email client for desktop users.
 - **Security:** Keeps your private keys on your local machine, not on a server.
 - **Configuration:** Set up your account via POP3 (to remove mail from the server) or IMAP, then generate a key pair in the "End-to-End Encryption" settings.
 
-#### 2. K-9 Mail / Thunderbird for Android (Mobile)
+#### 2. Thunderbird for Android (formerly K-9 Mail)
 
-For Android users, K-9 Mail is the standard open-source client (currently rebranding to Thunderbird for Android).
+For Android users, Thunderbird for Android is the standard open-source client. K-9 Mail became Thunderbird for Android in October 2024.
 
 - **Integration:** Works with **OpenKeychain**, a separate app that manages your PGP keys on Android.
-- **Setup:** Install both K-9 Mail and OpenKeychain. Create your keys in OpenKeychain, then link it in K-9 settings.
+- **Setup:** Install both Thunderbird for Android and OpenKeychain. Create your keys in OpenKeychain, then enable OpenPGP support in the account's end-to-end encryption settings.
 
 #### 3. GPG4win / GPG Suite (Advanced)
 
@@ -147,7 +148,7 @@ Encryption protects the _content_, but not the _metadata_ (who is talking to who
 **Recommended Services:**
 
 - **SimpleLogin:** Open source, owned by Proton.
-- **AnonAddy:** Open source, highly configurable.
+- **addy.io (formerly AnonAddy):** Open source, highly configurable.
 
 **Use Case:** If you are signing up for a localized Iranian service that might be breached or monitored, use an alias. If the government seizes the database, they find a useless alias, not your primary secure email.
 
@@ -158,7 +159,7 @@ Encryption protects the _content_, but not the _metadata_ (who is talking to who
 1.  **Strong Passwords:** Use a Diceware passphrase (4+ random words) managed by a password manager like **KeepassXC**.
 2.  **Two-Factor Authentication (2FA):**
     - **NEVER use SMS 2FA** in Iran. Telecommunication companies (MCI, Irancell) are state-monitored and SMS interception is trivial.
-    - Use **TOTP apps** (Raivo OTP on iOS, Aegis on Android) or hardware keys (YubiKey).
+    - Use **TOTP apps** (Ente Auth or 2FAS on iOS, Aegis on Android) or hardware keys (YubiKey).
 3.  **Disable HTML Images:** In your email settings (Proton/Thunderbird), disable "Load remote content." This prevents trackers from logging your IP address and location when you open an email.
 4.  **VPN/Tor:** Always access your email provider through a secure VPN or Tor. If the internet is cut (National Information Network), these services will be inaccessible; keep offline backups of critical data.
 5.  **Headers:** Be aware that email headers (sender IP, server path) are usually visible. Use a VPN to mask your origin IP even when using a secure client.

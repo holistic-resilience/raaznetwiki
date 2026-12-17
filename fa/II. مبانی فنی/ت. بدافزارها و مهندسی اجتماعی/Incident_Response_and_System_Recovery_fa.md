@@ -33,7 +33,7 @@ prerequisites:
     "Calm mindset under pressure",
   ]
 estimated_read_time: "20 minutes"
-last_updated: "2026-02-15"
+last_updated: "2026-12-16"
 other_languages:
   en: "/en/wiki/technical-foundations/malware-and-social-engineering/incident-response-and-system-recovery"
 ---
@@ -113,7 +113,7 @@ other_languages:
 ### ۳. تقویت احراز هویت (معضل پیامک)
 
 - **حذف تایید پیامکی (SMS 2FA):** اپراتورهای مخابراتی ایران (همراه اول، ایرانسل، رایتل) موظف به رهگیری پیامک‌ها برای سرویس‌های امنیتی هستند. **تایید دو مرحله‌ای پیامکی در ایران امن نیست.**
-- **استفاده از اپلیکیشن‌های احراز هویت:** از اپلیکیشن‌های TOTP (مانند Google Authenticator، Raivo، Aegis) یا کلیدهای سخت‌افزاری (YubiKey) استفاده کنید.
+- **استفاده از اپلیکیشن‌های احراز هویت:** از اپلیکیشن‌های TOTP (مانند Google Authenticator، Ente Auth، Aegis) یا کلیدهای سخت‌افزاری (YubiKey) استفاده کنید.
 - **تولید کدهای پشتیبان (Backup Codes):** این کدها را برای روز مبادا که به دستگاه خود دسترسی ندارید، در جایی امن و آفلاین ذخیره کنید.
 
 ---

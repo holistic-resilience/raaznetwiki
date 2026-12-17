@@ -16,6 +16,7 @@ audience: [General Public, Activists, Journalists, Privacy-Conscious Users]
 topics:
   ["Data Backup", "Disaster Recovery", "Encrypted Storage", "Mobile Security"]
 summary: "Comprehensive guide to creating resilient, encrypted backup strategies tailored for the Iranian context, including defense against device seizure and internet blackouts."
+last_updated: "2026-12-16"
 source: "Consolidated from Security in a Box, Privacy Guides, and Freedom of the Press Foundation"
 content_type: "Educational Guide"
 security_level: "High"
@@ -122,14 +123,15 @@ Mobile data is often the most vulnerable during an arrest.
 
 ### Signal (Critical)
 
-Signal messages are **not** stored on Signal's servers. If you lose your phone, you lose your chats unless you have a backup.
+Signal messages are **not** stored on Signal's servers unless you turn on Signal Secure Backups, which are end-to-end encrypted. If you lose your phone, you lose your chats unless you have a backup.
 
 - **Android:**
-  1.  Settings > Chats > Chat backups > **Turn On**.
-  2.  **Write down the 30-digit passphrase.** This is the _only_ key to your data.
-  3.  A backup file is created on your phone.
-  4.  **Crucial Step:** Move this file off your phone (to a PC or USB) regularly. If the phone is seized, the internal backup is lost with it.
-- **iOS:** Signal iOS allows transferring data to a new device or iPad/Mac, but does not support traditional file-based backups like Android.
+  1.  Settings > Backups > On-device backups > **Turn On**, then choose a folder.
+  2.  **Write down the recovery key.** This is the _only_ key to your data. (Backups made with older Signal versions use a 30-digit passphrase instead.)
+  3.  Backup files are created in that folder on your phone.
+  4.  **Crucial Step:** Move this backup folder off your phone (to a PC or USB) regularly. If the phone is seized, the internal backup is lost with it.
+- **iOS & Desktop:** Since Signal 8.30 (September 2026), Signal for iOS and Desktop can also make encrypted on-device backups, protected by a recovery key. Move these off the device regularly, as above.
+- **Signal Secure Backups:** Optional encrypted backups stored on Signal's servers (Android since September 2025, iOS since November 2025). They also use a 64-character recovery key. If you lose the key, Signal cannot restore your backup.
 
 ### 2FA Authenticator Apps
 
@@ -162,7 +164,7 @@ A backup is a failure until you have successfully restored from it.
 | :--------------- | :--------- | :----------------- | :---------------------------------------------------------------------- |
 | **VeraCrypt**    | Encryption | USB/HDD Encryption | Essential. Use "Hidden Volume" feature for high-risk situations.        |
 | **Cryptomator**  | Encryption | Cloud Security     | Use this to safely use Google Drive/Dropbox.                            |
-| **Syncthing**    | Sync       | P2P Sync           | Great for syncing between phone/laptop on local Wi-Fi without internet. |
+| **Syncthing**    | Sync       | P2P Sync           | Great for syncing between phone/laptop on local Wi-Fi without internet. On Android, use **Syncthing-Fork** (the official Android app was discontinued in December 2024). |
 | **Proton Drive** | Cloud      | Easy E2EE          | Good, but have a VPN ready as it may be filtered.                       |
 | **Aegis**        | Mobile     | 2FA Backup         | Superior to Google Auth/Authy. Open source & offline.                   |
 

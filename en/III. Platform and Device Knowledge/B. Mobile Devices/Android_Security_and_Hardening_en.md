@@ -28,7 +28,7 @@ source: "Raaznet Aggregated Resources"
 content_type: "Configuration Guide"
 security_level: "High"
 language: "English"
-last_updated: "2026-02-18"
+last_updated: "2026-12-16"
 prerequisites: ["Basic Android familiarity", "Access to device settings"]
 estimated_read_time: "20 minutes"
 other_languages:
@@ -199,7 +199,7 @@ If your device is confiscated:
 | 🟠 **High**     | Switch to **Aurora Store** and **Obtainium**; avoid Cafe Bazaar.    |
 | 🟠 **High**     | Delete Advertising ID.                                              |
 | 🟡 **Medium**   | Enable "Sensors Off" tile for quick privacy.                        |
-| 🟡 **Medium**   | Switch default browser to **Brave** or **Mull** (hardened Firefox). |
+| 🟡 **Medium**   | Switch default browser to **Brave**. |
 
 ---
 

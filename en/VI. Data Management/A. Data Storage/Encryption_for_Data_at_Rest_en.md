@@ -20,6 +20,7 @@ topics:
     "Mobile Security",
   ]
 summary: "Comprehensive guide to protecting stored data from physical seizure and unauthorized access using encryption tools like VeraCrypt, Cryptomator, and mobile lockdown features."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated"
 content_type: "Guide"
 security_level: "High"
@@ -152,7 +153,7 @@ We only recommend tools that meet these standards:
 | **Disk Encryption**  | **VeraCrypt**   | Win/Linux   | Best for plausible deniability.                         |
 | **Cloud Encryption** | **Cryptomator** | All         | Best for Google Drive/Dropbox.                          |
 | **MacOS Disk**       | **FileVault**   | macOS       | Use a local recovery key.                               |
-| **Mobile Backups**   | **Signal**      | Android/iOS | Enable "Chat Backups" with a 30-digit passphrase.       |
+| **Mobile Backups**   | **Signal**      | Android/iOS | Turn on Settings > Backups > On-device backups and write down the recovery key. |
 | **File Deletion**    | **BleachBit**   | Win/Linux   | Securely wipes free space (see "Secure Data Deletion"). |
 
 ---

@@ -28,7 +28,7 @@ source: "Raaznet Aggregated Knowledge"
 content_type: "Guide"
 security_level: "High"
 language: "English"
-last_updated: "2026-02-18"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/شناخت-پلتفرمها-و-تجهیزات/پلتفرمهای-ارتباطی/mainstream-social-media-security"
 ---
@@ -57,7 +57,7 @@ Before configuring specific apps, apply these "Golden Rules" to all your social 
 Do not use SMS Two-Factor Authentication (2FA) linked to Irancell, MCI (Hamrah Aval), or Rightel.
 
 - **The Risk:** Iranian telecommunication providers are legally required to cooperate with security services. SMS codes can be intercepted to hijack your accounts.
-- **The Solution:** Use **Time-Based One-Time Passwords (TOTP)** via apps like **Raivo OTP** (iOS), **Aegis** (Android), or **Ente Auth**. If available, use a hardware security key (YubiKey) or Passkeys.
+- **The Solution:** Use **Time-Based One-Time Passwords (TOTP)** via apps like **2FAS** (iOS), **Aegis** (Android), or **Ente Auth**. If available, use a hardware security key (YubiKey) or Passkeys.
 
 ### 3. Sanitize Media (Metadata Removal)
 
@@ -169,7 +169,7 @@ If you are at risk of imminent arrest or device seizure:
 
 | Platform      | Critical Action Item                                                   |
 | :------------ | :--------------------------------------------------------------------- |
-| **All**       | **Disable SMS 2FA**; Use Authenticator Apps (Aegis/Raivo).             |
+| **All**       | **Disable SMS 2FA**; Use Authenticator Apps (Aegis/Ente Auth).             |
 | **All**       | **Remove Metadata** (Location/Device info) from photos before posting. |
 | **Facebook**  | Disable **Link History** in browser settings.                          |
 | **Instagram** | Set **Following List** visibility to private/minimal.                  |

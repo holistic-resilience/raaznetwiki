@@ -16,7 +16,7 @@ source: "Raaznet Aggregated Resources"
 content_type: "Guide"
 security_level: "High"
 language: "Persian"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   en: "/en/wiki/circumvention-and-counter-surveillance-concepts/anonymity-and-privacy-preservation/digital-identity-management-and-pseudonymity"
 ---
@@ -115,12 +115,12 @@ other_languages:
 1.  **جستجوی خود:** یک "خود-داکسینگ" انجام دهید. نام واقعی، نام کاربری و شماره تلفن‌های خود را در گوگل، DuckDuckGo و دیتابیس‌های جستجوی افراد ایرانی جستجو کنید.
 2.  **بازرسی حساب‌های قدیمی:** انجمن‌ها، وبلاگ‌ها یا حساب‌های شبکه اجتماعی قدیمی که ممکن است نام مستعار شما را به زندگی واقعی‌تان متصل کنند (مثلاً یک پست قدیمی اینستاگرام که در آن موقعیت خود را تگ کرده‌اید) حذف کنید.
 3.  **مدیریت متادیتا:** قبل از آپلود عکس یا ویدیو (به‌ویژه از اعتراضات)، متادیتا (EXIF) را پاک کنید.
-    - **ابزارها:** [ObscuraCam](https://guardianproject.info/apps/obscuracam/) (اندروید)، [Scrambled Exif](https://f-droid.org/packages/com.cannibal_vox.scrambled_exif/) (اندروید)، یا **ExifCleaner** (دسکتاپ).
+    - **ابزارها:** [ObscuraCam](https://guardianproject.info/apps/obscuracam/) (اندروید)، [Scrambled Exif](https://f-droid.org/packages/com.jarsilio.android.scrambledeggsif/) (اندروید)، یا **ExifCleaner** (دسکتاپ).
     - **هشدار:** اکثر پلتفرم‌های اجتماعی هنگام آپلود به طور خودکار متادیتا را حذف می‌کنند، اما فایل ممکن است در حین آپلود شنود شود یا از دستگاه شما استخراج گردد.
 
 ### امن‌سازی حساب‌ها
 
-- **تایید دو مرحله‌ای (2FA):** روی _تمام_ حساب‌ها تایید دو مرحله‌ای را فعال کنید. از **اپلیکیشن‌های TOTP** (مانند Raivo، Aegis، Ente Auth) یا **کلیدهای سخت‌افزاری** (YubiKey) استفاده کنید. **از پیامک (SMS) برای 2FA استفاده نکنید**، زیرا اپراتورها در ایران می‌توانند کدها را شنود کنند.
+- **تایید دو مرحله‌ای (2FA):** روی _تمام_ حساب‌ها تایید دو مرحله‌ای را فعال کنید. از **اپلیکیشن‌های TOTP** (مانند 2FAS، Aegis، Ente Auth) یا **کلیدهای سخت‌افزاری** (YubiKey) استفاده کنید. **از پیامک (SMS) برای 2FA استفاده نکنید**، زیرا اپراتورها در ایران می‌توانند کدها را شنود کنند.
 - **مدیریت رمز عبور:** از **Bitwarden** یا **KeePassXC** برای تولید رمزهای عبور منحصر‌به‌فرد و پیچیده برای هر هویت استفاده کنید. هرگز از یک رمز عبور دو بار استفاده نکنید.
 
 ---

@@ -22,6 +22,7 @@ topics:
     "Anti-Censorship",
   ]
 summary: "Comprehensive guide for Iranian activists on communicating securely during protests (online and offline) and documenting human rights violations safely."
+last_updated: "2026-12-16"
 source: "Consolidated from Security in a Box, Tactical Tech, and Certfa"
 content_type: "Operational Guide"
 security_level: "High"
@@ -81,7 +82,6 @@ When the government implements a blackout (SHOMA/National Information Network), 
   - _Use Case:_ Coordinating with a group within a crowd or nearby streets.
   - _Setup:_ Install and pair devices _before_ the internet is cut.
   - _Security Note:_ While Briar hides content, using Bluetooth/Wi-Fi makes you radio-visible. Use only when necessary.
-- **Silence (Android):** If data is cut but SMS (GSM) is still working, Silence encrypts SMS messages. _Note: Both parties must have the app._
 
 ---
 

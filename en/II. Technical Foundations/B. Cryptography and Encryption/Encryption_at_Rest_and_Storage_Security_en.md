@@ -32,7 +32,7 @@ prerequisites:
     "Understanding of passwords vs. encryption",
   ]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-06"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/مبانی-فنی/رمزنگاری-و-رمزگذاری/encryption-at-rest-and-storage-security"
 ---
@@ -146,11 +146,11 @@ Losing a device to seizure often means losing the data permanently if you don't 
 
 Signal messages are stored locally.
 
-1.  Go to **Settings > Chats > Chat backups**.
-2.  Enable backups.
-3.  **Write down the 30-digit passphrase.**
-4.  Store the backup file off the device (e.g., on a computer or USB).
-5.  _Note:_ Without the passphrase, the backup is useless. Signal (the organization) cannot recover it for you.
+1.  Go to **Settings > Backups > On-device backups**.
+2.  Turn on backups and choose a folder.
+3.  **Write down the recovery key.** (Backups made with older Signal versions use a 30-digit passphrase.)
+4.  Store the backup folder off the device (e.g., on a computer or USB).
+5.  _Note:_ Without the recovery key, the backup is useless. Signal (the organization) cannot recover it for you.
 
 ### Zero-Knowledge Cloud Storage
 

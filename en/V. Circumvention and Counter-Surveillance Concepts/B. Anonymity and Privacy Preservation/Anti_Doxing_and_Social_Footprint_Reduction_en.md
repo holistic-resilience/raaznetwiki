@@ -25,7 +25,7 @@ topics:
 summary: "A comprehensive guide to reducing your digital footprint and protecting against doxing attacks, specifically tailored for the Iranian threat landscape."
 content_type: "Guide"
 security_level: "High"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/مفاهیم-عبور-از-سانسور-و-مقابله-با-نظارت/ناشناسماندن-و-حفظ-حریم-خصوصی/anti-doxing-and-social-footprint-reduction"
 ---
@@ -96,8 +96,8 @@ The most effective defense is separating your identities.
 Files carry invisible data (EXIF) that can reveal your location, camera model, and time.
 
 - **Photos:** Before posting images (especially of protests), remove metadata.
-  - **Android:** Use [Scrambled Exif](https://f-droid.org/packages/com.cannibal_tux.scrambled/).
-  - **Desktop:** Use [MAT2](https://0xacab.org/jvoisin/mat2) or [ExifCleaner](https://exifcleaner.com/).
+  - **Android:** Use [Scrambled Exif](https://f-droid.org/packages/com.jarsilio.android.scrambledeggsif/).
+  - **Desktop:** Use [MAT2](https://github.com/jvoisin/mat2) or [ExifCleaner](https://exifcleaner.com/).
   - **Manual:** Take a screenshot of the photo and post the screenshot. Screenshots usually generate new metadata without the original GPS tags.
 - **Visual Sanitization:**
   - Blur faces, tattoos, and unique street landmarks using tools like **ObscuraCam** or the blur tool in **Signal**.
@@ -128,11 +128,10 @@ Instagram is widely used in Iran and heavily monitored.
 
 - **Protect your Tweets:** If your account is personal, lock it.
 - **Old Tweet Scrub:** Use services like `Redact.dev` or `TweetDelete` to wipe old posts that might contain identifying info (like birthdays or location check-ins) from years ago.
-- **Two-Factor Authentication (2FA):** Switch from SMS 2FA (vulnerable to state interception) to an Authenticator App (Aegis, Raivo, Google Auth) or a Security Key.
+- **Two-Factor Authentication (2FA):** Switch from SMS 2FA (vulnerable to state interception) to an Authenticator App (Aegis, Ente Auth, Google Auth) or a Security Key.
 
 ### Telegram
 
-- **People Nearby:** Ensure "People Nearby" is **OFF**. This feature can triangulate your exact location.
 - **P2P Calls:** Go to Settings > Privacy > Calls > Peer-to-Peer. Set to **Nobody**. P2P calls expose your IP address to the caller.
 - **Forwarded Messages:** Set "Who can add a link to my account when forwarding my messages" to **Nobody**. This prevents people from clicking your name in a forwarded message to find your profile.
 
@@ -161,7 +160,7 @@ If your personal information is published by regime-affiliated accounts (e.g., A
 | **Redaction** | **ObscuraCam** / **Signal**    | Blurs faces and identifying features securely.     |
 | **Search**    | **Yandex Images**              | Powerful reverse image search to find your photos. |
 | **Cleanup**   | **Redact.dev**                 | Automates deleting old social media history.       |
-| **Identity**  | **SimpleLogin** / **AnonAddy** | Creates email aliases to protect your real email.  |
+| **Identity**  | **SimpleLogin** / **addy.io**  | Creates email aliases to protect your real email.  |
 
 ---
 

@@ -28,7 +28,7 @@ security_level: "High"
 language: "English"
 prerequisites: ["Basic computer literacy", "Ability to install software"]
 estimated_read_time: "15 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   en: "/en/wiki/circumvention-and-counter-surveillance-concepts/anonymity-and-privacy-preservation/secure-browsing-and-fingerprinting-protection"
 ---
@@ -129,7 +129,7 @@ other_languages:
 
 این فقط یک مسدودکننده تبلیغات نیست؛ بلکه یک "مسدودکننده محتوای طیف وسیع" است. این موثرترین ابزار برای حذف ردیاب‌ها و اسکریپت‌های مخرب است.
 
-- **موجود برای:** فایرفاکس، کروم، اج، بریو (هرچند بریو خود دارای سپر داخلی است).
+- **موجود برای:** فایرفاکس و بریو (هرچند بریو خود دارای سپر داخلی است). کروم نسخه کامل این افزونه را غیرفعال کرده و مایکروسافت اج نیز از سال ۲۰۲۶ حذف تدریجی آن را آغاز کرده است؛ در این مرورگرها فقط **uBlock Origin Lite**، که نسخه‌ای محدودتر است، کار می‌کند.
 - **چرا برای ایران:** اسکریپت‌های ردیابی که هم توسط تبلیغات خارجی و هم ابزارهای نظارتی داخلی استفاده می‌شوند را مسدود می‌کند. همچنین با مسدود کردن تبلیغات سنگین، در مصرف پهنای باند (که در ایران گران است) صرفه‌جویی می‌کند.
 - **هشدار:** اطمینان حاصل کنید که **uBlock Origin** (ساخته Raymond Hill) را نصب می‌کنید، _نه_ "uBlock" یا "uBlock Plus".
 

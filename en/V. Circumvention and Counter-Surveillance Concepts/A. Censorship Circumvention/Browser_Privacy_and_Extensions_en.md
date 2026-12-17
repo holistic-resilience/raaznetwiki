@@ -16,6 +16,7 @@ audience: [General Public, Activists, Journalists]
 topics:
   ["Browser Hardening", "Content Blocking", "Anti-Fingerprinting", "WebRTC"]
 summary: "Guide to hardening web browsers against surveillance and tracking, with a focus on essential extensions like uBlock Origin and critical configurations for the Iranian context."
+last_updated: "2026-12-16"
 source: "Raaznet Aggregated Resources"
 content_type: "Educational Guide"
 security_level: "High"
@@ -130,7 +131,6 @@ Mobile browsers are often more limited in their privacy capabilities.
 
 - **Android:**
   - **Firefox for Android:** Supports **uBlock Origin** as an add-on. This is the best option for privacy on Android.
-  - **Mull Browser:** A hardened version of Firefox for Android (available on F-Droid), recommended for advanced users.
 - **iOS (iPhone/iPad):**
   - Apple restricts all browsers to use the WebKit engine, meaning Firefox on iOS is essentially a "skin" over Safari.
   - **AdGuard for iOS:** Since extensions are limited, use the AdGuard app to block ads and trackers in Safari.
