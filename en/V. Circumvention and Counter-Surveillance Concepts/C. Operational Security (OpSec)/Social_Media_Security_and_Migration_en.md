@@ -29,7 +29,7 @@ security_level: "High"
 language: "English"
 prerequisites: ["Basic understanding of social media settings", "VPN usage"]
 estimated_read_time: "20 minutes"
-last_updated: "2026-02-17"
+last_updated: "2026-12-16"
 other_languages:
   fa: "/fa/wiki/مفاهیم-عبور-از-سانسور-و-مقابله-با-نظارت/امنیت-عملیاتی-opsec/social-media-security-and-migration"
 ---
@@ -61,7 +61,7 @@ In a high-risk environment, mixing your personal identity with your political or
 ### 2. Strong Authentication
 
 - **Passwords:** Use unique, long passphrases (16+ characters) stored in a password manager (e.g., KeePassXC, Bitwarden).
-- **2FA (Two-Factor Authentication):** **Avoid SMS 2FA.** Iranian mobile carriers (MCI, Irancell) are state-controlled and can intercept SMS codes. Use an authenticator app (like Aegis, Raivo, or Google Authenticator) or a hardware security key.
+- **2FA (Two-Factor Authentication):** **Avoid SMS 2FA.** Iranian mobile carriers (MCI, Irancell) are state-controlled and can intercept SMS codes. Use an authenticator app (like Aegis, 2FAS, Ente Auth, or Google Authenticator) or a hardware security key.
 
 ### 3. Metadata Hygiene
 
@@ -81,7 +81,7 @@ Instagram is widely used in Iran but is heavily monitored.
 - **Close Friends:** Use the "Close Friends" list for sensitive stories, but assume anyone can screenshot them.
 - **Activity Status:** Go to Settings and turn off "Show Activity Status" to hide when you are online.
 - **Hidden Words:** Use the "Hidden Words" feature to filter out harassment and bot comments automatically.
-- **Disappearing Mode:** For sensitive DMs, use vanish mode, but remember that **Instagram DMs are not end-to-end encrypted by default**. Do not discuss sensitive operational details here.
+- **Disappearing Mode:** For sensitive DMs, use vanish mode, but remember that **Instagram DMs are not end-to-end encrypted**. Meta removed the optional encrypted chats on 8 May 2026. Do not discuss sensitive operational details here.
 
 ### X (formerly Twitter)
 
@@ -126,7 +126,7 @@ If you are targeted by a regime cyber-army or trolls:
 
 1.  **Do Not Engage:** Replies boost their visibility.
 2.  **Go Private:** Temporarily lock your accounts.
-3.  **Block and Report:** Use mass-blocking tools like **Block Party** (if available/compatible) or manually block instigators.
+3.  **Block and Report:** Block instigators and report them.
 4.  **Document:** Take screenshots of threats for potential future legal or asylum claims, then delete the notifications.
 
 ---
@@ -153,14 +153,13 @@ A decentralized network of independent servers.
 
 #### 2. Bluesky
 
-An alternative to X founded by Jack Dorsey.
+An alternative to X. Jack Dorsey announced it in 2019 as a Twitter-funded project, and Jay Graber built and runs it; it is now an independent company, and Dorsey left its board in 2024.
 
 - **Pros:** Familiar interface for X users, user-controlled moderation tools.
 - **Cons:** Still centralized in terms of company ownership, though the protocol is open.
 
 ### Migration Tools
 
-- **Fedifinder / Debirdify:** These tools help you find your X (Twitter) mutuals on Mastodon.
 - **Cyd:** Helps back up your tweets and data from X before you delete your account.
 
 ### Migration Strategy for Iranian Users
