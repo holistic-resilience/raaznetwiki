@@ -51,7 +51,7 @@ The foundation of your mobile security is the operating system itself. While sto
 
 **GrapheneOS** is the recommended choice for high-risk users, including activists and journalists. It is a hardened version of Android that prioritizes privacy and security without sacrificing usability.
 
-- **Device Support:** Currently limited to **Google Pixel** devices. Motorola announced a GrapheneOS partnership in March 2026, with its first supported phones expected in 2027. Pixels are supported because Pixels meet specific hardware security requirements (Titan M2 security chip, verified boot support for custom keys).
+- **Device Support:** Currently limited to **Google Pixel** devices. Motorola announced a GrapheneOS partnership in March 2026, with its first supported phones expected in 2027. Pixels qualify because they meet specific hardware security requirements (Titan M2 security chip, verified boot support for custom keys).
 - **Key Features:**
   - **Sandboxed Google Play:** Runs Google services as regular apps without special system privileges. You get app compatibility (notifications, maps) without giving Google deep access to your device.
   - **Hardened Memory Allocator:** Makes it significantly harder for attackers to exploit memory corruption vulnerabilities.
@@ -68,8 +68,8 @@ If you cannot use GrapheneOS, you must harden your stock Android device.
 - **Updates are Critical:** Ensure your device is still receiving security updates. If your phone is "End-of-Life" (no longer supported), it is vulnerable to known exploits.
   - _Samsung:_ Offers up to 4-7 years of updates on newer models.
   - _Xiaomi/Other:_ Support windows vary; check manufacturer sites.
-- **Advanced Protection (Android 16+):** Google's one-switch high-security mode, similar to iPhone Lockdown Mode. It disables 2G, keeps Google Play Protect on, reboots the phone after 72 hours locked, and limits USB to charging while locked. It also blocks installing apps from outside the Play Store, so it conflicts with Obtainium and F-Droid.
-  - _Settings → Security & privacy → Advanced Protection → Device Protection._
+- **Advanced Protection (Android 16+):** Google's one-switch high-security mode, similar to iPhone Lockdown Mode. It disables 2G, keeps Google Play Protect on, reboots the phone after 72 hours locked, and limits USB to charging while locked. It also blocks installing apps from outside the Play Store, and updates to apps already installed that way, so it conflicts with Obtainium and F-Droid.
+  - _Settings → Security & privacy → Other settings → Advanced Protection → Device protection._
 
 ### A Note on Other Custom ROMs
 
@@ -126,13 +126,13 @@ Accessing the Google Play Store is often restricted in Iran due to sanctions or 
     - _Best for:_ Free and Open Source Software (FOSS).
     - _Why:_ Apps are auditable and generally privacy-respecting. Use the "Droid-ify" client for a better experience and faster updates than the official F-Droid app.
 
-> **Developer verification:** Since 30 September 2026, certified Android phones in Brazil, Indonesia, Singapore and Thailand only install apps from developers registered with Google. Google plans to extend this worldwide in 2027. Apps from unregistered developers, including some on F-Droid and GitHub, will then need Android's slower "advanced flow" to install.
+> **Developer verification:** Since 30 September 2026, certified Android phones in Brazil, Indonesia, Singapore and Thailand block apps from developers not registered with Google, unless they are installed through Android's "advanced flow" or adb. Google plans to extend this worldwide in 2027. Apps from unregistered developers, including some on F-Droid and GitHub, will then need that slower route to install. GrapheneOS is not a certified Google OS, so it is not affected.
 
 ### Essential Privacy Apps
 
 | Category      | Recommended App             | Notes                                                                                       |
 | :------------ | :-------------------------- | :------------------------------------------------------------------------------------------ |
-| **Browser**   | **Vanadium**                | Vanadium (GrapheneOS Chrome).                                                               |
+| **Browser**   | **Vanadium** or **Brave**   | Vanadium (GrapheneOS Chrome) on GrapheneOS; Brave or Cromite on stock Android.               |
 | **Messaging** | **Signal**                  | Enable "Registration Lock" and disappearing messages.                                       |
 | **Keyboard**  | **HeliBoard**               | Open-source keyboard that does not log keystrokes or send data to the cloud.                |
 | **Camera**    | **Secure Camera**           | Removes EXIF metadata (location, device model) from photos by default.                      |

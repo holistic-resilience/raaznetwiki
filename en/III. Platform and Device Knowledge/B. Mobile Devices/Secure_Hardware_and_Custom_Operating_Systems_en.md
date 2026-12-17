@@ -50,7 +50,7 @@ Software security relies entirely on hardware integrity. If the hardware is comp
 
 ### Recommended Device: Google Pixel
 
-Despite the irony of recommending a Google product for privacy, **Google Pixel** phones (specifically Pixel 8 and newer) are currently the only devices that meet the strict hardware security requirements for a truly secure setup.
+Despite the irony of recommending a Google product for privacy, **Google Pixel** phones are currently the only devices that meet the strict hardware security requirements for a truly secure setup. If you are buying one, choose a Pixel 8 or newer.
 
 - **Titan M2 Security Chip:** A dedicated hardware component that handles encryption keys and verified boot. It isolates your most sensitive data (like your passcode) from the main processor, making it extremely difficult for forensic tools (like Cellebrite used by Iranian authorities) to brute-force your password.
 - **Verified Boot with Custom Keys:** Unlike other brands, Pixels allow you to lock the bootloader with _custom_ cryptographic keys. This ensures that only your trusted operating system (e.g., GrapheneOS) can run on the device. If an attacker tries to tamper with the OS, the phone will refuse to boot.

@@ -45,7 +45,7 @@ This guide covers selecting the right edition, performing a clean installation, 
 
 ### Windows 10 vs. Windows 11
 
-**Windows 10 reached its End of Life (EOL) on October 14, 2025**. It now gets security updates only through Microsoft's consumer Extended Security Updates (ESU) program, which ends on October 12, 2027. After that date, it will be vulnerable to new attacks.
+**Windows 10 reached its End of Life (EOL) on October 14, 2025**. It now gets security updates only through Microsoft's consumer Extended Security Updates (ESU) program, which ends on October 12, 2027. Enrolling in ESU requires a Microsoft account, which may not be reachable from Iran. Without enrollment, Windows 10 has had no security updates since October 2025 and is vulnerable to new attacks.
 
 - **Recommendation:** If your hardware supports it, upgrade to **Windows 11**.
 - **Hardware Limitations:** If your device cannot run Windows 11 securely, consider switching to a Linux distribution (e.g., Ubuntu, Fedora) before ESU ends in October 2027.
